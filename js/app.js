@@ -478,7 +478,7 @@ function viewQuiz(arg) {
     ${r ? `<p class="why"><b>${qz.answers[i] === q.answer ? 'Correct.' : 'Incorrect.'}</b> <span translate="no">${esc(q.why)}</span></p>` : ''}</fieldset>`).join('');
   const fresh = AI.config().key ? '<button class="btn ghost" data-act="quizai">Fresh questions from the tutor</button>' : '';
   const foot = !r ? `<div class="row"><button class="btn solid" data-act="quizsubmit">Check my answers</button>${fresh}</div>`
-    : `<div class="result ${r.pass ? 'pass' : 'fail'}"><p><b>You scored ${r.score} of ${n}.</b></p><p>${r.pass ? (w === WEEKS.length - 1 ? 'Passed. You have completed the whole programme. Congratulations!' : 'Passed. The next week is now unlocked.') : 'Not quite. Review the explanations and try again with new questions.'}</p>
+    : `<div class="result ${r.pass ? 'pass' : 'fail'}"><p><b>You scored ${r.score} of ${n}.</b></p><p>${r.pass ? (w === WEEKS.length - 1 ? 'Passed. You have completed the whole programme. Congratulations!' : 'Passed. The next week is now unlocked.') : 'Not quite. Review the explanations and try again with new questions.'}</p>${r.pass ? '' : missedBlock(S.get().quizzes[w])}
       <div class="row">${r.pass ? '<a class="btn solid" href="#/today">Continue</a>' : '<button class="btn solid" data-act="quiznew">Try again with new questions</button>'}${r.pass ? '' : fresh}${back}</div></div>`;
   return head + items + foot;
 }

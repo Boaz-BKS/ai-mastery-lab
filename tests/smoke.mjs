@@ -1,8 +1,9 @@
 // Smoke tests: data integrity plus the main learner journeys, run in a simulated browser (jsdom).
 import { JSDOM } from 'jsdom';
 import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('../', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const read = f => JSON.parse(fs.readFileSync(ROOT + f, 'utf8'));
 let fails = 0;
 const ok = (c, m) => { if (!c) fails++; console.log((c ? 'PASS ' : 'FAIL ') + m); };
@@ -66,7 +67,8 @@ await quiz('en', false); ok(/Not quite/.test(view()) && /questions you missed/.t
 await go('#/learn/1'); ok(/Coming up\. Finish/.test(view()), 'week 2 stays locked after a fail');
 await go('#/quiz/0'); await quiz('en', true); ok(new RegExp('You scored ' + COUNT + ' of ' + COUNT).test(view()), 'quiz: all correct passes');
 await go('#/learn/1'); ok(!/Coming up\. Finish/.test(view()), 'week 2 unlocks after passing');
-await go('#/learn/0'); ok(/Hint/.test(view()) && /Week complete/.test(view()) && /around /.test(view()), 'learn: hints, weekly digest and ETA dates');
+await go('#/today'); ok(/around /.test(view()), 'today: ETA to finish the remaining weeks');
+await go('#/learn/0'); ok(/Hint/.test(view()) && /Week complete/.test(view()) && /Quiz best/.test(view()), 'learn: hints and weekly digest on a completed week');
 await go('#/review'); click('[data-act="rvnew"]'); await tick(80);
 ok(document.querySelectorAll('fieldset.qz').length === 5, 'spaced review: a 5-question mix from passed weeks');
 
