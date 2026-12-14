@@ -1,0 +1,378 @@
+[
+ {
+  "id": "r1",
+  "title": "ChatGPT tutorial for beginners",
+  "type": "video",
+  "lang": "English",
+  "desc": "A complete beginner walkthrough of ChatGPT for everyday professional work.",
+  "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc"
+ },
+ {
+  "id": "r2",
+  "title": "Microsoft Learn: AI learning paths",
+  "type": "course",
+  "lang": "English",
+  "desc": "Structured modules on AI concepts, generative AI and responsible use.",
+  "url": "https://learn.microsoft.com/en-us/training/"
+ },
+ {
+  "id": "r3",
+  "title": "Google AI Essentials / AI skills",
+  "type": "course",
+  "lang": "English",
+  "desc": "Explore Google's AI learning resources; availability and certificates may vary by course and region.",
+  "url": "https://grow.google/intl/ssa-en/ai-skills/"
+ },
+ {
+  "id": "r4",
+  "title": "Formation ChatGPT pour le travail",
+  "type": "video",
+  "lang": "French",
+  "desc": "French YouTube search for professional ChatGPT use and prompt engineering.",
+  "url": "https://www.youtube.com/results?search_query=formation+ChatGPT+productivite+professionnelle+prompt+engineering+francais"
+ },
+ {
+  "id": "r5",
+  "title": "AI for business: full course",
+  "type": "video",
+  "lang": "English",
+  "desc": "Long-form course on applying AI across business functions, from research to operations.",
+  "url": "https://www.youtube.com/watch?v=1NvwSx_Sj9o"
+ },
+ {
+  "id": "r6",
+  "title": "Google for Small Business",
+  "type": "course",
+  "lang": "English",
+  "desc": "Business growth, digital skills and practical small-business learning.",
+  "url": "https://grow.google/intl/ssa-en/"
+ },
+ {
+  "id": "r7",
+  "title": "AI pour l'entrepreneuriat",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on business plans, market research and AI for entrepreneurs.",
+  "url": "https://www.youtube.com/results?search_query=formation+IA+entrepreneuriat+etude+de+marche+business+plan+francais"
+ },
+ {
+  "id": "r8",
+  "title": "Business Model Canvas explained",
+  "type": "video",
+  "lang": "Both",
+  "desc": "Learn the business model canvas and apply it to a real idea.",
+  "url": "https://www.youtube.com/results?search_query=business+model+canvas+explained+francais+english"
+ },
+ {
+  "id": "r9",
+  "title": "n8n beginner level 1 course (official)",
+  "type": "video",
+  "lang": "English",
+  "desc": "n8n's own beginner course: nodes, triggers and your first workflows.",
+  "url": "https://www.youtube.com/watch?v=4BVTkqbn_tY"
+ },
+ {
+  "id": "r10",
+  "title": "n8n official documentation",
+  "type": "tool",
+  "lang": "English",
+  "desc": "Install, configure and learn n8n nodes, credentials and workflow execution.",
+  "url": "https://docs.n8n.io/"
+ },
+ {
+  "id": "r11",
+  "title": "n8n automation en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French-language tutorials for n8n workflow automation.",
+  "url": "https://www.youtube.com/results?search_query=formation+n8n+automatisation+IA+francais"
+ },
+ {
+  "id": "r12",
+  "title": "Webhook and API basics",
+  "type": "video",
+  "lang": "English",
+  "desc": "Understand HTTP requests, webhooks and API-based integrations.",
+  "url": "https://www.youtube.com/results?search_query=webhooks+REST+API+beginner+tutorial"
+ },
+ {
+  "id": "r13",
+  "title": "AI Agents for Beginners (Microsoft, full course)",
+  "type": "video",
+  "lang": "English",
+  "desc": "Microsoft's ten-lesson course taking you from agent concepts to working code.",
+  "url": "https://www.youtube.com/watch?v=OhI005_aJkA"
+ },
+ {
+  "id": "r14",
+  "title": "n8n AI agent tutorials",
+  "type": "video",
+  "lang": "English",
+  "desc": "Build tool-using AI agents and workflows with human approval.",
+  "url": "https://www.youtube.com/results?search_query=n8n+AI+agent+masterclass+tools+human+approval"
+ },
+ {
+  "id": "r15",
+  "title": "Agents IA avec n8n",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on AI agents, tools and automation.",
+  "url": "https://www.youtube.com/results?search_query=agents+IA+n8n+formation+complete+francais"
+ },
+ {
+  "id": "r16",
+  "title": "Hugging Face Agents Course",
+  "type": "course",
+  "lang": "English",
+  "desc": "Free course material covering AI agents, tools and practical frameworks.",
+  "url": "https://huggingface.co/learn/agents-course"
+ },
+ {
+  "id": "r17",
+  "title": "Python for Everybody",
+  "type": "course",
+  "lang": "English",
+  "desc": "Free learning materials for Python fundamentals and data handling.",
+  "url": "https://www.py4e.com/"
+ },
+ {
+  "id": "r18",
+  "title": "Harvard CS50's Introduction to Programming with Python",
+  "type": "video",
+  "lang": "English",
+  "desc": "Harvard's full Python course, published free by freeCodeCamp.",
+  "url": "https://www.youtube.com/watch?v=nLRL_NcnK-4"
+ },
+ {
+  "id": "r19",
+  "title": "Apprendre Python : cours complet pour débutants",
+  "type": "video",
+  "lang": "French",
+  "desc": "Tutoriel vidéo français très complet sur les bases de Python.",
+  "url": "https://www.youtube.com/watch?v=oUJolR5bX6g"
+ },
+ {
+  "id": "r20",
+  "title": "GitHub Skills",
+  "type": "course",
+  "lang": "English",
+  "desc": "Interactive, free lessons for GitHub basics and collaboration.",
+  "url": "https://skills.github.com/"
+ },
+ {
+  "id": "r21",
+  "title": "Streamlit documentation",
+  "type": "tool",
+  "lang": "English",
+  "desc": "Build Python data and AI apps with a simple interactive interface.",
+  "url": "https://docs.streamlit.io/"
+ },
+ {
+  "id": "r22",
+  "title": "Streamlit Python tutorial (crash course)",
+  "type": "video",
+  "lang": "English",
+  "desc": "Build data and AI web apps in Python with Streamlit, from zero.",
+  "url": "https://www.youtube.com/watch?v=_9WiB2PDO7k"
+ },
+ {
+  "id": "r23",
+  "title": "Google AI Studio",
+  "type": "tool",
+  "lang": "English",
+  "desc": "Prototype with Gemini models; check current free-tier limits and terms.",
+  "url": "https://aistudio.google.com/"
+ },
+ {
+  "id": "r24",
+  "title": "Créer une application IA avec Python",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials for building AI applications using Python and Streamlit.",
+  "url": "https://www.youtube.com/results?search_query=creer+application+IA+Python+Streamlit+tutoriel+francais"
+ },
+ {
+  "id": "r25",
+  "title": "Hugging Face Learn",
+  "type": "course",
+  "lang": "English",
+  "desc": "Free learning tracks for machine learning, NLP, agents and open-source AI.",
+  "url": "https://huggingface.co/learn"
+ },
+ {
+  "id": "r26",
+  "title": "Learn RAG from scratch (LangChain engineer)",
+  "type": "video",
+  "lang": "English",
+  "desc": "Build retrieval-augmented generation step by step in Python.",
+  "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8"
+ },
+ {
+  "id": "r27",
+  "title": "RAG en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French-language explanations of RAG and knowledge-base assistants.",
+  "url": "https://www.youtube.com/results?search_query=formation+RAG+intelligence+artificielle+francais"
+ },
+ {
+  "id": "r28",
+  "title": "Ollama documentation",
+  "type": "tool",
+  "lang": "English",
+  "desc": "Run compatible open-weight language models locally; hardware requirements vary.",
+  "url": "https://ollama.com/"
+ },
+ {
+  "id": "r29",
+  "title": "Microsoft Learn en français",
+  "type": "course",
+  "lang": "French",
+  "desc": "Structured AI learning modules in French: concepts, generative AI and responsible use.",
+  "url": "https://learn.microsoft.com/fr-fr/training/"
+ },
+ {
+  "id": "r30",
+  "title": "L’IA générative en pratique",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on generative AI, prompting and everyday productivity.",
+  "url": "https://www.youtube.com/results?search_query=formation+IA+generative+prompts+productivite+francais"
+ },
+ {
+  "id": "r31",
+  "title": "Business plan et étude de marché",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on market research, business models and financial planning.",
+  "url": "https://www.youtube.com/results?search_query=etude+de+marche+business+plan+cours+francais"
+ },
+ {
+  "id": "r32",
+  "title": "API et webhooks en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on HTTP requests, webhooks and API integrations.",
+  "url": "https://www.youtube.com/results?search_query=tutoriel+api+webhook+francais+debutant"
+ },
+ {
+  "id": "r33",
+  "title": "n8n : workflows et API en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French-language n8n tutorials covering HTTP requests and workflow logic.",
+  "url": "https://www.youtube.com/results?search_query=tutoriel+n8n+http+request+workflow+francais"
+ },
+ {
+  "id": "r34",
+  "title": "Les agents IA en pratique",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on building and using AI agents.",
+  "url": "https://www.youtube.com/results?search_query=agents+IA+tutoriel+francais+complet"
+ },
+ {
+  "id": "r35",
+  "title": "Cours sur les agents IA",
+  "type": "course",
+  "lang": "French",
+  "desc": "French course material on AI agents, tools and practical frameworks.",
+  "url": "https://www.youtube.com/results?search_query=cours+agents+IA+francais+formation+complete"
+ },
+ {
+  "id": "r36",
+  "title": "Git et GitHub en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on Git, GitHub and version control basics.",
+  "url": "https://www.youtube.com/results?search_query=tutoriel+git+github+francais+debutant"
+ },
+ {
+  "id": "r37",
+  "title": "Cours Python complet en français",
+  "type": "course",
+  "lang": "French",
+  "desc": "Structured French lessons covering Python fundamentals and data handling.",
+  "url": "https://www.youtube.com/results?search_query=cours+python+complet+francais+debutant"
+ },
+ {
+  "id": "r38",
+  "title": "Gemini et Google AI Studio en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials for prototyping with Gemini models and Google AI Studio.",
+  "url": "https://www.youtube.com/results?search_query=google+ai+studio+gemini+tutoriel+francais"
+ },
+ {
+  "id": "r39",
+  "title": "Streamlit en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials for building Python apps with Streamlit.",
+  "url": "https://www.youtube.com/results?search_query=streamlit+tutoriel+francais+python+application"
+ },
+ {
+  "id": "r40",
+  "title": "Machine learning en français",
+  "type": "course",
+  "lang": "French",
+  "desc": "Free French learning material on machine learning, NLP and open-source AI.",
+  "url": "https://www.youtube.com/results?search_query=machine+learning+cours+francais+gratuit"
+ },
+ {
+  "id": "r41",
+  "title": "Embeddings et RAG en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on embeddings, chunking and retrieval pipelines.",
+  "url": "https://www.youtube.com/results?search_query=embeddings+RAG+tutoriel+francais"
+ },
+ {
+  "id": "r42",
+  "title": "Digital Skills for Africa (Google)",
+  "type": "course",
+  "lang": "Both",
+  "desc": "Free Google training in digital and AI skills for African learners; some courses offer certificates.",
+  "url": "https://grow.google/intl/africa/"
+ },
+ {
+  "id": "r43",
+  "title": "World Bank Open Data",
+  "type": "course",
+  "lang": "Both",
+  "desc": "Free macro and sector data to ground market research in real numbers.",
+  "url": "https://data.worldbank.org/"
+ },
+ {
+  "id": "r44",
+  "title": "MTN MoMo API developer portal",
+  "type": "tool",
+  "lang": "English",
+  "desc": "Official docs for mobile-money collections, disbursements and sandbox testing.",
+  "url": "https://momodeveloper.mtn.com/"
+ },
+ {
+  "id": "r45",
+  "title": "Africa's Talking APIs",
+  "type": "tool",
+  "lang": "English",
+  "desc": "SMS, payments and voice APIs widely used in East Africa; a sandbox is available.",
+  "url": "https://developers.africastalking.com/"
+ },
+ {
+  "id": "r46",
+  "title": "API et paiements mobiles en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on calling payment and mobile-money APIs.",
+  "url": "https://www.youtube.com/results?search_query=api+paiement+mobile+tutoriel+francais"
+ },
+ {
+  "id": "r47",
+  "title": "Automatiser avec les API : tutoriels en français",
+  "type": "video",
+  "lang": "French",
+  "desc": "French tutorials on connecting services and automating with APIs.",
+  "url": "https://www.youtube.com/results?search_query=automatisation+api+francais+tutoriel+debutant"
+ }
+]

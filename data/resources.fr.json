@@ -1,0 +1,190 @@
+{
+ "r1": {
+  "title": "Tutoriel ChatGPT pour débutants",
+  "desc": "Un parcours complet pour débutants sur ChatGPT dans le travail de tous les jours."
+ },
+ "r2": {
+  "title": "Microsoft Learn : parcours d’apprentissage IA",
+  "desc": "Modules structurés sur les concepts d’IA, l’IA générative et l’usage responsable."
+ },
+ "r3": {
+  "title": "Google AI Essentials / compétences IA",
+  "desc": "Découvrez les ressources d’apprentissage IA de Google ; la disponibilité et les certificats varient selon le cours et la région."
+ },
+ "r4": {
+  "title": "Formation ChatGPT pour le travail",
+  "desc": "Recherche YouTube en français sur l’usage professionnel de ChatGPT et le prompt engineering."
+ },
+ "r5": {
+  "title": "L’IA pour l’entreprise : cours complet",
+  "desc": "Cours long format sur l’application de l’IA dans l’entreprise, de la recherche aux opérations."
+ },
+ "r6": {
+  "title": "Google pour les petites entreprises",
+  "desc": "Croissance d’entreprise, compétences numériques et formation pratique pour les petites entreprises."
+ },
+ "r7": {
+  "title": "L’IA pour l’entrepreneuriat",
+  "desc": "Tutoriels en français sur les plans d’affaires, l’étude de marché et l’IA pour les entrepreneurs."
+ },
+ "r8": {
+  "title": "Le Business Model Canvas expliqué",
+  "desc": "Apprenez le business model canvas et appliquez-le à une idée réelle."
+ },
+ "r9": {
+  "title": "Cours n8n niveau débutant (officiel)",
+  "desc": "Le cours débutant officiel de n8n : nœuds, déclencheurs et premiers workflows."
+ },
+ "r10": {
+  "title": "Documentation officielle de n8n",
+  "desc": "Installez, configurez et apprenez les nœuds, les identifiants et l’exécution des workflows n8n."
+ },
+ "r11": {
+  "title": "Automatisation n8n en français",
+  "desc": "Tutoriels en français sur l’automatisation de workflows avec n8n."
+ },
+ "r12": {
+  "title": "Bases des webhooks et des API",
+  "desc": "Comprenez les requêtes HTTP, les webhooks et les intégrations par API."
+ },
+ "r13": {
+  "title": "AI Agents for Beginners (Microsoft, cours complet)",
+  "desc": "Le cours Microsoft en dix leçons, des concepts d’agents au code fonctionnel."
+ },
+ "r14": {
+  "title": "Tutoriels n8n sur les agents IA",
+  "desc": "Créez des agents IA et des workflows avec outils et validation humaine."
+ },
+ "r15": {
+  "title": "Agents IA avec n8n",
+  "desc": "Tutoriels en français sur les agents IA, les outils et l’automatisation."
+ },
+ "r16": {
+  "title": "Cours Hugging Face sur les agents",
+  "desc": "Cours gratuit sur les agents IA, les outils et les frameworks pratiques."
+ },
+ "r17": {
+  "title": "Python pour tous (Python for Everybody)",
+  "desc": "Supports gratuits pour apprendre les bases de Python et le traitement des données."
+ },
+ "r18": {
+  "title": "Introduction à la programmation avec Python (CS50, Harvard)",
+  "desc": "Le cours complet de Python de Harvard, publié gratuitement par freeCodeCamp."
+ },
+ "r19": {
+  "title": "Apprendre Python : cours complet pour débutants",
+  "desc": "Tutoriel vidéo français très complet sur les bases de Python."
+ },
+ "r20": {
+  "title": "GitHub Skills",
+  "desc": "Leçons interactives et gratuites sur les bases de GitHub et la collaboration."
+ },
+ "r21": {
+  "title": "Documentation Streamlit",
+  "desc": "Créez des applications Python de données et d’IA avec une interface interactive simple."
+ },
+ "r22": {
+  "title": "Tutoriel Streamlit (cours accéléré)",
+  "desc": "Créez des applications web de données et d’IA en Python avec Streamlit, de zéro."
+ },
+ "r23": {
+  "title": "Google AI Studio",
+  "desc": "Prototypez avec les modèles Gemini ; vérifiez les limites et conditions actuelles de l’offre gratuite."
+ },
+ "r24": {
+  "title": "Créer une application IA avec Python",
+  "desc": "Tutoriels en français pour créer des applications d’IA avec Python et Streamlit."
+ },
+ "r25": {
+  "title": "Hugging Face Learn",
+  "desc": "Parcours gratuits sur l’apprentissage automatique, le NLP, les agents et l’IA open source."
+ },
+ "r26": {
+  "title": "Le RAG de zéro (ingénieur LangChain)",
+  "desc": "Construisez la génération augmentée par la recherche, étape par étape, en Python."
+ },
+ "r27": {
+  "title": "Le RAG en français",
+  "desc": "Explications en français sur le RAG et les assistants à base de connaissances."
+ },
+ "r28": {
+  "title": "Documentation Ollama",
+  "desc": "Exécutez des modèles de langage ouverts en local ; la configuration matérielle requise varie."
+ },
+ "r29": {
+  "title": "Microsoft Learn en français",
+  "desc": "Modules structurés d’apprentissage de l’IA en français : concepts, IA générative et usage responsable."
+ },
+ "r30": {
+  "title": "L’IA générative en pratique",
+  "desc": "Tutoriels en français sur l’IA générative, les prompts et la productivité au quotidien."
+ },
+ "r31": {
+  "title": "Business plan et étude de marché",
+  "desc": "Tutoriels en français sur l’étude de marché, les modèles économiques et la planification financière."
+ },
+ "r32": {
+  "title": "API et webhooks en français",
+  "desc": "Tutoriels en français sur les requêtes HTTP, les webhooks et les intégrations par API."
+ },
+ "r33": {
+  "title": "n8n : workflows et API en français",
+  "desc": "Tutoriels n8n en français sur les requêtes HTTP et la logique des workflows."
+ },
+ "r34": {
+  "title": "Les agents IA en pratique",
+  "desc": "Tutoriels en français sur la création et l’utilisation d’agents IA."
+ },
+ "r35": {
+  "title": "Cours sur les agents IA",
+  "desc": "Supports de cours en français sur les agents IA, les outils et les frameworks pratiques."
+ },
+ "r36": {
+  "title": "Git et GitHub en français",
+  "desc": "Tutoriels en français sur Git, GitHub et les bases du contrôle de version."
+ },
+ "r37": {
+  "title": "Cours Python complet en français",
+  "desc": "Leçons structurées en français sur les bases de Python et le traitement des données."
+ },
+ "r38": {
+  "title": "Gemini et Google AI Studio en français",
+  "desc": "Tutoriels en français pour prototyper avec les modèles Gemini et Google AI Studio."
+ },
+ "r39": {
+  "title": "Streamlit en français",
+  "desc": "Tutoriels en français pour créer des applications Python avec Streamlit."
+ },
+ "r40": {
+  "title": "Machine learning en français",
+  "desc": "Supports gratuits en français sur l’apprentissage automatique, le NLP et l’IA open source."
+ },
+ "r41": {
+  "title": "Embeddings et RAG en français",
+  "desc": "Tutoriels en français sur les embeddings, le découpage et les pipelines de recherche."
+ },
+ "r42": {
+  "title": "Digital Skills for Africa (Google)",
+  "desc": "Formations Google gratuites en compétences numériques et IA pour l’Afrique ; certains cours délivrent des certificats."
+ },
+ "r43": {
+  "title": "Données ouvertes de la Banque mondiale",
+  "desc": "Données macro et sectorielles gratuites pour fonder l’étude de marché sur des chiffres réels."
+ },
+ "r44": {
+  "title": "Portail développeurs MTN MoMo API",
+  "desc": "Documentation officielle des encaissements, décaissements et tests en sandbox du mobile money."
+ },
+ "r45": {
+  "title": "API Africa's Talking",
+  "desc": "API de SMS, paiements et voix très utilisées en Afrique de l’Est ; un sandbox est disponible."
+ },
+ "r46": {
+  "title": "API et paiements mobiles en français",
+  "desc": "Tutoriels en français sur l’appel d’API de paiement et de mobile money."
+ },
+ "r47": {
+  "title": "Automatiser avec les API : tutoriels en français",
+  "desc": "Tutoriels en français pour connecter des services et automatiser avec des API."
+ }
+}

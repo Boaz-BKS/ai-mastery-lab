@@ -1,0 +1,1426 @@
+[
+ [
+  {
+   "q": "Which prompt structure most reliably improves AI results?",
+   "options": [
+    "Role, task, context, constraints and desired output format",
+    "One or two keywords",
+    "A long polite greeting before the question",
+    "Asking it to be creative with no details"
+   ],
+   "answer": 0,
+   "why": "Clear structure removes guesswork, so the model has what it needs."
+  },
+  {
+   "q": "Why should you verify facts in AI-generated text?",
+   "options": [
+    "Models can state plausible but incorrect information",
+    "AI never uses real data",
+    "Verification makes answers shorter",
+    "It is only needed when writing code"
+   ],
+   "answer": 0,
+   "why": "Fluent text is not proof of accuracy."
+  },
+  {
+   "q": "An AI analyses your spreadsheet and reports a total. What is the best next step?",
+   "options": [
+    "Recalculate the total yourself or with a spreadsheet formula",
+    "Accept it because it sounds confident",
+    "Ask the AI to confirm it again",
+    "Delete the spreadsheet"
+   ],
+   "answer": 0,
+   "why": "Calculations must be checked independently of the tool that produced them."
+  },
+  {
+   "q": "What makes a reusable prompt template valuable?",
+   "options": [
+    "Placeholders for the parts that change, so it works for many tasks",
+    "It is as long as possible",
+    "It hides the task from the model",
+    "It only works once"
+   ],
+   "answer": 0,
+   "why": "Templates save time and keep quality consistent."
+  },
+  {
+   "q": "Two AI assistants answer differently. What should you do?",
+   "options": [
+    "Fact-check the differing claims against reliable sources",
+    "Pick the longer answer",
+    "Pick the one that sounds more confident",
+    "Average the two answers"
+   ],
+   "answer": 0,
+   "why": "Differences show where verification is most needed."
+  },
+  {
+   "q": "What should a research brief clearly mark?",
+   "options": [
+    "Uncertainties and unverified claims, with source links",
+    "Only the claims that support your view",
+    "Nothing; a brief should sound certain",
+    "Only the author's name"
+   ],
+   "answer": 0,
+   "why": "Honest uncertainty lets readers judge the evidence."
+  },
+  {
+   "q": "Besides rough notes, what helps AI write a professional email?",
+   "options": [
+    "The audience, purpose and desired tone",
+    "Nothing; notes are enough",
+    "Only the subject line",
+    "A request to make it as long as possible"
+   ],
+   "answer": 0,
+   "why": "Context about audience and purpose shapes tone and content."
+  },
+  {
+   "q": "Why keep a library of tested prompts?",
+   "options": [
+    "To save time and get consistent quality on repeated tasks",
+    "Because prompts expire every day",
+    "Because AI forgets who you are",
+    "So you never have to edit a prompt"
+   ],
+   "answer": 0,
+   "why": "Proven prompts are reusable assets."
+  },
+  {
+   "q": "What does the “context” part of a prompt provide?",
+   "options": [
+    "Background, data and constraints the model needs to do the task well",
+    "The model’s password",
+    "The length of the answer only",
+    "A random example unrelated to the task"
+   ],
+   "answer": 0,
+   "why": "Without context, the model has to guess what you need."
+  },
+  {
+   "q": "Why should you avoid pasting confidential data into a public AI tool?",
+   "options": [
+    "It may be stored or used in ways you cannot control",
+    "It makes the answer less accurate",
+    "AI tools cannot read text",
+    "It is slower"
+   ],
+   "answer": 0,
+   "why": "Treat anything you paste as potentially exposed."
+  },
+  {
+   "q": "The AI’s answer is vague. What is the most effective fix?",
+   "options": [
+    "Add specifics to the prompt: audience, format and an example of what good looks like",
+    "Repeat the same prompt louder",
+    "Switch the topic",
+    "Accept the vague answer"
+   ],
+   "answer": 0,
+   "why": "More precise instructions produce more precise output."
+  },
+  {
+   "q": "What is an AI hallucination?",
+   "options": [
+    "A confident-sounding statement that is false or unsupported",
+    "A slow response",
+    "A formatting error",
+    "A refusal to answer"
+   ],
+   "answer": 0,
+   "why": "This is why claims need checking."
+  },
+  {
+   "q": "What is the fastest way to improve a weak AI answer?",
+   "options": [
+    "Give more specific context and constraints",
+    "Ask the same thing again",
+    "Make the prompt much longer",
+    "Switch to another language"
+   ],
+   "answer": 0,
+   "why": "Specific context and constraints target exactly what is missing."
+  },
+  {
+   "q": "What should you do before sharing an AI-drafted report?",
+   "options": [
+    "Check every fact, number and name yourself",
+    "Add a longer introduction",
+    "Ask the AI if it is correct",
+    "Remove all sources"
+   ],
+   "answer": 0,
+   "why": "AI can be wrong with total confidence; human verification stays essential."
+  },
+  {
+   "q": "Which task suits AI best in everyday office work?",
+   "options": [
+    "Drafting a first version of a routine document",
+    "Making the final decision on a budget",
+    "Signing a contract",
+    "Replacing a legal review"
+   ],
+   "answer": 0,
+   "why": "AI excels at producing first drafts; final decisions stay with people."
+  },
+  {
+   "q": "What is the benefit of giving AI a role in the prompt?",
+   "options": [
+    "It sets the tone, depth and perspective of the answer",
+    "It makes the answer shorter",
+    "It hides your identity",
+    "It unlocks hidden features"
+   ],
+   "answer": 0,
+   "why": "The role frames the expertise and level of detail you expect."
+  }
+ ],
+ [
+  {
+   "q": "What is the best first step in finding a business opportunity?",
+   "options": [
+    "Identify a problem that people or businesses would pay to solve",
+    "Pick a product you like and build it",
+    "Copy the biggest competitor",
+    "Design the logo"
+   ],
+   "answer": 0,
+   "why": "Real, paid-for problems are where opportunities begin."
+  },
+  {
+   "q": "What is a customer persona for?",
+   "options": [
+    "Describing a specific target customer and their needs so you can test the need",
+    "Replacing conversations with customers",
+    "Setting the product price",
+    "Registering the company"
+   ],
+   "answer": 0,
+   "why": "A persona focuses research and interview questions."
+  },
+  {
+   "q": "AI gives you a competitor table with prices. What should you do?",
+   "options": [
+    "Verify prices and features on the competitors' own sources",
+    "Trust it, since AI has live prices",
+    "Ignore competitors",
+    "Raise your own price"
+   ],
+   "answer": 0,
+   "why": "Competitor data must come from verifiable sources."
+  },
+  {
+   "q": "A value proposition explains...",
+   "options": [
+    "Why a specific customer should choose your offer over alternatives",
+    "How much profit you want",
+    "Which tools you used",
+    "How many employees you have"
+   ],
+   "answer": 0,
+   "why": "It states the benefit to the customer, not your internal details."
+  },
+  {
+   "q": "What is the break-even point?",
+   "options": [
+    "Where revenue equals total costs",
+    "The first day of sales",
+    "The month with the highest revenue",
+    "The price of the cheapest competitor"
+   ],
+   "answer": 0,
+   "why": "Beyond break-even, the business starts making a profit."
+  },
+  {
+   "q": "What is essential in an AI-assisted financial projection?",
+   "options": [
+    "Listing assumptions clearly so they can be checked against real data",
+    "Hiding assumptions so the numbers look firm",
+    "Using only round numbers",
+    "Leaving out costs"
+   ],
+   "answer": 0,
+   "why": "A projection is only as good as its visible assumptions."
+  },
+  {
+   "q": "Why interview real customers after doing AI research?",
+   "options": [
+    "AI cannot confirm that real people will pay; interviews validate the need",
+    "Interviews are cheaper than AI",
+    "AI cannot summarise text",
+    "The law requires it"
+   ],
+   "answer": 0,
+   "why": "Validation needs evidence from the market."
+  },
+  {
+   "q": "A go-to-market plan mainly describes...",
+   "options": [
+    "How you will reach and convince your first customers",
+    "How the product code is written",
+    "How you will file taxes",
+    "How you will hire a CEO"
+   ],
+   "answer": 0,
+   "why": "It connects the offer to the people who need it."
+  },
+  {
+   "q": "Why rank business ideas against explicit criteria?",
+   "options": [
+    "It makes the choice comparable and less dependent on gut feeling",
+    "It guarantees the idea will succeed",
+    "It removes the need for research",
+    "It hides weak ideas from you"
+   ],
+   "answer": 0,
+   "why": "Scoring forces you to compare options fairly."
+  },
+  {
+   "q": "Which question is best for a customer interview?",
+   "options": [
+    "“Tell me about the last time you faced this problem.”",
+    "“Wouldn’t you love my product?”",
+    "“Is my idea brilliant?”",
+    "“Will you definitely buy it?”"
+   ],
+   "answer": 0,
+   "why": "Open questions about real past behaviour reveal true needs."
+  },
+  {
+   "q": "What is differentiation?",
+   "options": [
+    "What makes your offer meaningfully different from alternatives",
+    "Using a different colour from competitors",
+    "Always charging the lowest possible price",
+    "Copying the market leader"
+   ],
+   "answer": 0,
+   "why": "Customers choose what is better or different for them."
+  },
+  {
+   "q": "Why test your riskiest assumption first?",
+   "options": [
+    "If it is wrong, you learn it early and cheaply",
+    "It is the easiest to test",
+    "It proves the business will work",
+    "Investors require it"
+   ],
+   "answer": 0,
+   "why": "Early learning saves time and money."
+  },
+  {
+   "q": "What makes a market research question useful?",
+   "options": [
+    "It can be answered with real evidence from customers or sources",
+    "It sounds impressive",
+    "It can only be answered yes or no",
+    "It avoids mentioning competitors"
+   ],
+   "answer": 0,
+   "why": "A good question can be settled with data, not opinions."
+  },
+  {
+   "q": "Which cost is usually forgotten in a first financial projection?",
+   "options": [
+    "Ongoing costs like hosting, subscriptions and support time",
+    "The product price",
+    "The number of customers",
+    "The revenue"
+   ],
+   "answer": 0,
+   "why": "Recurring costs often outweigh the start-up costs."
+  },
+  {
+   "q": "Why compare several competitors instead of studying one?",
+   "options": [
+    "Patterns across competitors reveal what customers already expect",
+    "One competitor is always the best",
+    "It fills more pages",
+    "Competitors never matter"
+   ],
+   "answer": 0,
+   "why": "A single competitor gives a distorted picture of the market."
+  },
+  {
+   "q": "A business model canvas mainly helps you to...",
+   "options": [
+    "See how value, customers, channels and costs fit together",
+    "Write legal contracts",
+    "Design a logo",
+    "Calculate taxes"
+   ],
+   "answer": 0,
+   "why": "It shows at a glance whether the whole model is coherent."
+  }
+ ],
+ [
+  {
+   "q": "In n8n, what does a trigger do?",
+   "options": [
+    "Starts a workflow when an event happens or you run it manually",
+    "Stores your passwords",
+    "Ends the workflow",
+    "Only draws charts"
+   ],
+   "answer": 0,
+   "why": "Every workflow begins with a trigger."
+  },
+  {
+   "q": "What is a webhook?",
+   "options": [
+    "A URL that receives data sent by another system when an event occurs",
+    "A type of spreadsheet",
+    "A password manager",
+    "A way to delete workflows"
+   ],
+   "answer": 0,
+   "why": "Webhooks let other systems push data to your workflow."
+  },
+  {
+   "q": "Why validate incoming data in a workflow?",
+   "options": [
+    "To catch missing or wrong fields before they cause errors later",
+    "To make the workflow slower",
+    "Because free plans require it",
+    "To hide the data"
+   ],
+   "answer": 0,
+   "why": "Early validation prevents downstream failures."
+  },
+  {
+   "q": "What is the HTTP Request node used for?",
+   "options": [
+    "Calling an external API and receiving its response",
+    "Drawing diagrams",
+    "Editing the n8n source code",
+    "Renaming nodes"
+   ],
+   "answer": 0,
+   "why": "It connects your workflow to other services."
+  },
+  {
+   "q": "What does a conditional (IF) branch let you do?",
+   "options": [
+    "Send items down different paths depending on a rule, such as urgent or incomplete",
+    "Run the workflow twice",
+    "Encrypt data",
+    "Skip testing"
+   ],
+   "answer": 0,
+   "why": "Branches handle different cases differently."
+  },
+  {
+   "q": "What is a good practice for workflow failures?",
+   "options": [
+    "Add error handling, logging and a human notification",
+    "Ignore errors",
+    "Delete failed runs",
+    "Retry forever without telling anyone"
+   ],
+   "answer": 0,
+   "why": "Failures should be visible and handled."
+  },
+  {
+   "q": "Where should API credentials be kept in n8n?",
+   "options": [
+    "In the credentials store, not typed into shared fields or documents",
+    "In the workflow's name",
+    "In a public README",
+    "In every node"
+   ],
+   "answer": 0,
+   "why": "Central credentials reduce the risk of leaks."
+  },
+  {
+   "q": "What is JSON data in n8n?",
+   "options": [
+    "Structured key-value data passed between nodes",
+    "Only images",
+    "A scheduling format",
+    "An error code"
+   ],
+   "answer": 0,
+   "why": "Most nodes read and write JSON items."
+  },
+  {
+   "q": "What is the main benefit of automating a repetitive task?",
+   "options": [
+    "It saves time and reduces manual errors",
+    "It removes the need to ever check results",
+    "It makes the task more complicated",
+    "It guarantees no failures"
+   ],
+   "answer": 0,
+   "why": "Automation still needs monitoring."
+  },
+  {
+   "q": "What is a node in n8n?",
+   "options": [
+    "One step in a workflow that performs a specific action",
+    "A user account",
+    "A type of password",
+    "The whole workflow"
+   ],
+   "answer": 0,
+   "why": "Workflows are chains of connected nodes."
+  },
+  {
+   "q": "Why test a workflow with sample data before using real data?",
+   "options": [
+    "To find mistakes without affecting real records",
+    "Real data cannot be used in n8n",
+    "Sample data runs faster",
+    "Testing is optional for automations"
+   ],
+   "answer": 0,
+   "why": "Safe testing prevents costly mistakes."
+  },
+  {
+   "q": "An incomplete purchase request arrives. What should the workflow do?",
+   "options": [
+    "Route it to a person for review instead of processing it blindly",
+    "Process it anyway",
+    "Delete it silently",
+    "Crash"
+   ],
+   "answer": 0,
+   "why": "Human review handles cases automation cannot."
+  },
+  {
+   "q": "What is an API key used for?",
+   "options": [
+    "Authenticating your workflow to an external service",
+    "Encrypting your spreadsheet",
+    "Speeding up the internet",
+    "Naming your workflow"
+   ],
+   "answer": 0,
+   "why": "The key proves to the external service that the request comes from you."
+  },
+  {
+   "q": "When should a workflow send a notification to a human?",
+   "options": [
+    "When a step needs judgement or an error needs review",
+    "After every single node",
+    "Only at midnight",
+    "Never"
+   ],
+   "answer": 0,
+   "why": "Sensitive decisions and errors must stay under human control."
+  },
+  {
+   "q": "What is the safest way to test a new workflow?",
+   "options": [
+    "Run it with sample data that cannot damage anything",
+    "Run it on live customer data",
+    "Skip testing",
+    "Test only the last node"
+   ],
+   "answer": 0,
+   "why": "Sample data lets you exercise every path without risk."
+  },
+  {
+   "q": "What does error handling mean in a workflow?",
+   "options": [
+    "Defining what happens when a step fails, so nothing is silently lost",
+    "Deleting failed runs",
+    "Turning off the internet",
+    "Writing code in Python"
+   ],
+   "answer": 0,
+   "why": "Without error handling a failure goes unnoticed and data is lost."
+  }
+ ],
+ [
+  {
+   "q": "When is a plain workflow better than an agent?",
+   "options": [
+    "When the steps are fixed and predictable",
+    "When you want unpredictable behaviour",
+    "When no automation is needed",
+    "Never"
+   ],
+   "answer": 0,
+   "why": "Use the simplest tool that reliably does the job."
+  },
+  {
+   "q": "What does tool calling mean?",
+   "options": [
+    "The model requests an action through a defined tool, such as search or a calculator",
+    "The model repairs hardware",
+    "The model phones a user",
+    "The model retrains itself"
+   ],
+   "answer": 0,
+   "why": "Tools let a model act beyond generating text."
+  },
+  {
+   "q": "Why start an agent with read-only tools?",
+   "options": [
+    "They limit the damage if the agent makes a mistake",
+    "They are faster to name",
+    "Write tools do not exist",
+    "They need no testing"
+   ],
+   "answer": 0,
+   "why": "Least privilege keeps early mistakes harmless."
+  },
+  {
+   "q": "Human approval matters most before...",
+   "options": [
+    "Consequential or external actions, such as sending money or emails",
+    "Reading a harmless note",
+    "Formatting text",
+    "Counting words"
+   ],
+   "answer": 0,
+   "why": "Irreversible actions need a person's decision."
+  },
+  {
+   "q": "What is prompt injection?",
+   "options": [
+    "Hidden instructions in content the agent reads, trying to override its rules",
+    "A medical procedure",
+    "A faster prompt format",
+    "A syntax error"
+   ],
+   "answer": 0,
+   "why": "Treat all external content as untrusted."
+  },
+  {
+   "q": "Why require structured JSON output?",
+   "options": [
+    "Your code can validate required fields before acting",
+    "It makes answers more poetic",
+    "It removes the need for testing",
+    "It hides errors"
+   ],
+   "answer": 0,
+   "why": "Validation turns loose text into reliable data."
+  },
+  {
+   "q": "What should an agent's memory NOT store?",
+   "options": [
+    "Sensitive data such as passwords and personal identifiers",
+    "The user's preferred language",
+    "Task instructions",
+    "Public product names"
+   ],
+   "answer": 0,
+   "why": "Decide deliberately what must never be kept."
+  },
+  {
+   "q": "What does an audit trail record?",
+   "options": [
+    "What the agent did and why, so people can review it",
+    "The agent's password",
+    "Only the final answer",
+    "Nothing; agents explain themselves"
+   ],
+   "answer": 0,
+   "why": "Traceability supports accountability."
+  },
+  {
+   "q": "What is a bounded agent?",
+   "options": [
+    "An agent limited to a clear role, specific tools and defined success criteria",
+    "An agent with unlimited access",
+    "An agent that never uses tools",
+    "An agent that only works offline"
+   ],
+   "answer": 0,
+   "why": "Boundaries make behaviour predictable and safe."
+  },
+  {
+   "q": "Why define success criteria for an agent?",
+   "options": [
+    "So you can tell whether it did the job correctly",
+    "To make it run longer",
+    "To avoid testing",
+    "To hide its tools"
+   ],
+   "answer": 0,
+   "why": "You cannot evaluate what you did not define."
+  },
+  {
+   "q": "Which agent failure cases should you test?",
+   "options": [
+    "Missing data, a tool error and a malicious instruction in the input",
+    "Only the perfect case",
+    "Only very short inputs",
+    "None; agents never fail"
+   ],
+   "answer": 0,
+   "why": "Testing failures reveals weaknesses before users do."
+  },
+  {
+   "q": "Who should make the final decision in a supplier-research agent?",
+   "options": [
+    "A person, using the agent’s organised evidence",
+    "The agent alone",
+    "The cheapest supplier automatically",
+    "A random choice"
+   ],
+   "answer": 0,
+   "why": "The agent assists; people stay accountable."
+  },
+  {
+   "q": "What is the difference between an agent and a plain workflow?",
+   "options": [
+    "An agent decides which tools and steps to use; a workflow follows fixed steps",
+    "Agents are always cheaper",
+    "Workflows cannot use APIs",
+    "There is no difference"
+   ],
+   "answer": 0,
+   "why": "The agent decides; the workflow executes a predefined path."
+  },
+  {
+   "q": "Why give an agent a clear, narrow goal?",
+   "options": [
+    "Narrow goals limit mistakes and make success measurable",
+    "It uses more tokens, which is better",
+    "Broad goals are safer",
+    "Goals do not matter"
+   ],
+   "answer": 0,
+   "why": "The narrower the goal, the more predictable and checkable the agent."
+  },
+  {
+   "q": "What is a tool in an AI agent?",
+   "options": [
+    "A function or API the agent may call to act or fetch data",
+    "A chat window",
+    "A password",
+    "Only a type of database"
+   ],
+   "answer": 0,
+   "why": "Tools are the agent's means of action; choose them with care."
+  },
+  {
+   "q": "Why log every external action an agent takes?",
+   "options": [
+    "So people can audit and undo what the agent did",
+    "To make the agent faster",
+    "JSON requires it",
+    "To train the model"
+   ],
+   "answer": 0,
+   "why": "An audit trail keeps the agent's actions traceable and reversible."
+  }
+ ],
+ [
+  {
+   "q": "What does a Python dictionary store?",
+   "options": [
+    "Key-value pairs",
+    "Only numbers in order",
+    "Only text files",
+    "Images"
+   ],
+   "answer": 0,
+   "why": "Dictionaries look up values by key."
+  },
+  {
+   "q": "Why use environment variables for API keys?",
+   "options": [
+    "To keep secrets out of your code and out of GitHub",
+    "They make code run faster",
+    "Python requires them",
+    "They encrypt your disk"
+   ],
+   "answer": 0,
+   "why": "Hardcoded keys leak when code is shared."
+  },
+  {
+   "q": "What does try/except do?",
+   "options": [
+    "Handles errors so the program does not crash",
+    "Repeats code forever",
+    "Deletes a variable",
+    "Imports a library"
+   ],
+   "answer": 0,
+   "why": "It lets you respond to failures gracefully."
+  },
+  {
+   "q": "What is a CSV file?",
+   "options": [
+    "A plain-text table with values separated by commas",
+    "A compiled program",
+    "A video format",
+    "An encrypted archive"
+   ],
+   "answer": 0,
+   "why": "CSV is a simple way to exchange tabular data."
+  },
+  {
+   "q": "What does HTTP status 404 mean?",
+   "options": [
+    "The requested resource was not found",
+    "The request succeeded",
+    "The server is overloaded",
+    "Access was granted"
+   ],
+   "answer": 0,
+   "why": "Check the URL when you see 404."
+  },
+  {
+   "q": "What is a .gitignore file for?",
+   "options": [
+    "Listing files Git should not track, such as secrets and temporary files",
+    "Deleting Git history",
+    "Speeding up Python",
+    "Hosting a website"
+   ],
+   "answer": 0,
+   "why": "It keeps private or generated files out of the repository."
+  },
+  {
+   "q": "Why write functions?",
+   "options": [
+    "To package reusable logic you can call with different inputs",
+    "To store files",
+    "To make code run only once",
+    "To comment out code"
+   ],
+   "answer": 0,
+   "why": "Functions avoid repetition and make code testable."
+  },
+  {
+   "q": "What does json.dumps(data) do?",
+   "options": [
+    "Converts a Python object into a JSON string",
+    "Deletes the object",
+    "Sorts a list",
+    "Reads a CSV file"
+   ],
+   "answer": 0,
+   "why": "dumps serialises; loads does the reverse."
+  },
+  {
+   "q": "What does a for loop do?",
+   "options": [
+    "Repeats a block of code for each item in a sequence",
+    "Deletes a list",
+    "Stops the program",
+    "Creates a function"
+   ],
+   "answer": 0,
+   "why": "Loops avoid writing the same code many times."
+  },
+  {
+   "q": "Why should you never commit API keys to a public repository?",
+   "options": [
+    "Anyone can find and misuse them",
+    "GitHub deletes the repository",
+    "They slow down Git",
+    "Python cannot read them"
+   ],
+   "answer": 0,
+   "why": "Leaked keys can be abused and cost money."
+  },
+  {
+   "q": "What does a list index like items[0] give you?",
+   "options": [
+    "The first item in the list",
+    "The last item",
+    "The length of the list",
+    "A copy of the list"
+   ],
+   "answer": 0,
+   "why": "Python counts positions from zero."
+  },
+  {
+   "q": "Why check an API response’s status before using its data?",
+   "options": [
+    "To handle failures such as errors or missing resources",
+    "Status codes are decoration",
+    "To make the request faster",
+    "APIs never fail"
+   ],
+   "answer": 0,
+   "why": "Check success before trusting the data."
+  },
+  {
+   "q": "What does print('Total:', 3 + 4) output?",
+   "options": [
+    "Total: 7",
+    "Total: 3 + 4",
+    "34",
+    "An error"
+   ],
+   "answer": 0,
+   "why": "Python evaluates the expression before printing it."
+  },
+  {
+   "q": "What does importing a library in Python do?",
+   "options": [
+    "Makes ready-made functions available in your script",
+    "Deletes old code",
+    "Publishes your script online",
+    "Slows down the computer"
+   ],
+   "answer": 0,
+   "why": "A library brings tested code you do not have to rewrite."
+  },
+  {
+   "q": "Why keep functions small and focused?",
+   "options": [
+    "Small functions are easier to test, fix and reuse",
+    "Small functions run only once",
+    "Large functions are illegal",
+    "It saves disk space"
+   ],
+   "answer": 0,
+   "why": "A function should do one thing; that is what makes it reliable and reusable."
+  },
+  {
+   "q": "What is the first thing to do when a Python script raises an error?",
+   "options": [
+    "Read the error message and the line it points to",
+    "Delete the script",
+    "Reinstall Python",
+    "Rename the file"
+   ],
+   "answer": 0,
+   "why": "The error message says exactly where and why the script failed."
+  }
+ ],
+ [
+  {
+   "q": "What is Streamlit?",
+   "options": [
+    "A Python library for building interactive data and AI web apps",
+    "A database",
+    "A language model",
+    "A Git host"
+   ],
+   "answer": 0,
+   "why": "It turns Python scripts into simple web interfaces."
+  },
+  {
+   "q": "Why start with transparent rule-based calculations?",
+   "options": [
+    "They are checkable and reliable; AI extraction can be added as an option",
+    "AI cannot do any maths",
+    "Rules are required by law",
+    "Users prefer slow apps"
+   ],
+   "answer": 0,
+   "why": "Deterministic logic is easy to verify."
+  },
+  {
+   "q": "Why validate fields extracted from quotations?",
+   "options": [
+    "Extracted values may be missing or wrong",
+    "Streamlit forbids unvalidated data",
+    "CSV files are always perfect",
+    "To avoid downloads"
+   ],
+   "answer": 0,
+   "why": "Never act on unchecked extracted data."
+  },
+  {
+   "q": "What makes a good error message?",
+   "options": [
+    "It explains what went wrong and what the user can do next",
+    "It shows only a raw stack trace",
+    "It says just 'Error'",
+    "It hides all problems"
+   ],
+   "answer": 0,
+   "why": "Helpful messages let users recover."
+  },
+  {
+   "q": "What does a privacy notice in an AI app tell users?",
+   "options": [
+    "What data is processed and where it goes",
+    "How fast the app runs",
+    "The developer's favourite colour",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "Transparency builds trust and supports consent."
+  },
+  {
+   "q": "What is a key limit of running a model locally with Ollama?",
+   "options": [
+    "It needs enough hardware, and capability varies by model",
+    "It needs no hardware",
+    "It always beats cloud models",
+    "It cannot work offline"
+   ],
+   "answer": 0,
+   "why": "Check memory and model size first."
+  },
+  {
+   "q": "What should an app README include?",
+   "options": [
+    "Installation, how to run, and troubleshooting steps",
+    "Only a logo",
+    "Passwords",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "A README lets others reproduce your setup."
+  },
+  {
+   "q": "How does a downloadable CSV report help?",
+   "options": [
+    "It lets users keep and share results outside the app",
+    "It makes the app slower",
+    "It deletes the inputs",
+    "It hides the data"
+   ],
+   "answer": 0,
+   "why": "Exports make results portable."
+  },
+  {
+   "q": "Why show clear status messages in an app?",
+   "options": [
+    "They tell users what is happening and what to do next",
+    "They make the app look busy",
+    "They replace testing",
+    "They hide errors"
+   ],
+   "answer": 0,
+   "why": "Users trust apps that communicate clearly."
+  },
+  {
+   "q": "What should you do before an app sends user data to an AI service?",
+   "options": [
+    "Tell users what is sent and get their agreement",
+    "Send everything silently",
+    "Remove the privacy notice",
+    "Encrypt nothing"
+   ],
+   "answer": 0,
+   "why": "Consent and transparency come first."
+  },
+  {
+   "q": "Why test an app with sample cases?",
+   "options": [
+    "To find bugs and unexpected behaviour before real users do",
+    "To make it look finished",
+    "Sample cases are never realistic",
+    "Testing replaces documentation"
+   ],
+   "answer": 0,
+   "why": "Tests reveal problems early."
+  },
+  {
+   "q": "In a supplier comparison app, what makes the totals trustworthy?",
+   "options": [
+    "Transparent calculations that a person can verify",
+    "Hiding the formula",
+    "Rounding everything to zero",
+    "Using AI guesses only"
+   ],
+   "answer": 0,
+   "why": "Verifiable maths beats opaque output."
+  },
+  {
+   "q": "Why separate the interface from the AI logic in an app?",
+   "options": [
+    "You can change or test one without breaking the other",
+    "It makes the app heavier",
+    "Interfaces cannot contain logic",
+    "It hides the app from users"
+   ],
+   "answer": 0,
+   "why": "Separation of concerns keeps each part simpler to evolve."
+  },
+  {
+   "q": "What should an app do when the AI service is unreachable?",
+   "options": [
+    "Show a clear message and keep the user's input safe",
+    "Delete the user's data",
+    "Crash silently",
+    "Retry forever"
+   ],
+   "answer": 0,
+   "why": "Users must understand what happened and lose nothing."
+  },
+  {
+   "q": "Why limit what a deployed AI app can do?",
+   "options": [
+    "Fewer possible actions mean fewer ways to make harmful mistakes",
+    "Limits increase cost",
+    "Users prefer slow apps",
+    "Limits are only for testing"
+   ],
+   "answer": 0,
+   "why": "Every possible action is a potential source of harm; keep them few and checked."
+  },
+  {
+   "q": "What is the point of a sample dataset for testing your app?",
+   "options": [
+    "You can check outputs against known expected results",
+    "Sample data trains the model",
+    "It replaces the README",
+    "It hides errors"
+   ],
+   "answer": 0,
+   "why": "With expected results known, every test becomes an objective check."
+  }
+ ],
+ [
+  {
+   "q": "What does RAG do?",
+   "options": [
+    "Retrieves relevant passages and gives them to the model to ground its answer",
+    "Adds random generated text",
+    "Retrains the model on every question",
+    "Replaces the database"
+   ],
+   "answer": 0,
+   "why": "Grounding reduces made-up answers."
+  },
+  {
+   "q": "What is chunking?",
+   "options": [
+    "Splitting documents into smaller passages for retrieval",
+    "Compressing images",
+    "Encrypting files",
+    "Translating text"
+   ],
+   "answer": 0,
+   "why": "Smaller passages are easier to match to a query."
+  },
+  {
+   "q": "What do embeddings represent?",
+   "options": [
+    "Text as numbers so that similar meanings are close together",
+    "Pictures of the text",
+    "Passwords",
+    "Typing speed"
+   ],
+   "answer": 0,
+   "why": "Similarity search relies on them."
+  },
+  {
+   "q": "Why should answers cite their source passages?",
+   "options": [
+    "So users can check each answer against the source",
+    "To make answers longer",
+    "To impress readers",
+    "To skip retrieval"
+   ],
+   "answer": 0,
+   "why": "Citations make answers verifiable."
+  },
+  {
+   "q": "If retrieval finds nothing relevant, what should the assistant do?",
+   "options": [
+    "Say the answer was not found in the sources",
+    "Guess confidently",
+    "Invent a citation",
+    "Answer from rumours"
+   ],
+   "answer": 0,
+   "why": "Admitting a gap is better than hallucinating."
+  },
+  {
+   "q": "How does a test set of questions with expected evidence help?",
+   "options": [
+    "It measures grounding and reveals hallucinations",
+    "It speeds up embeddings",
+    "It replaces retrieval",
+    "It removes the need for documents"
+   ],
+   "answer": 0,
+   "why": "Evaluation needs repeatable tests."
+  },
+  {
+   "q": "What is the purpose of access controls in RAG?",
+   "options": [
+    "Making sure users only retrieve documents they are allowed to see",
+    "Hiding the chat box",
+    "Slowing down answers",
+    "Deleting chunks"
+   ],
+   "answer": 0,
+   "why": "Otherwise the assistant can leak confidential material."
+  },
+  {
+   "q": "Why practise with non-sensitive sample documents?",
+   "options": [
+    "To avoid exposing confidential data while testing",
+    "Sensitive documents cannot be parsed",
+    "Embeddings require it",
+    "Models refuse them"
+   ],
+   "answer": 0,
+   "why": "Learn safely before using real data."
+  },
+  {
+   "q": "Why does chunk size matter in RAG?",
+   "options": [
+    "Chunks that are too large or too small retrieve less useful passages",
+    "It changes the language of the documents",
+    "It encrypts the documents",
+    "It has no effect"
+   ],
+   "answer": 0,
+   "why": "Chunk size affects retrieval quality."
+  },
+  {
+   "q": "What is a knowledge base in a RAG system?",
+   "options": [
+    "The collection of documents the assistant searches for answers",
+    "The model’s training data",
+    "A list of user passwords",
+    "The chat history only"
+   ],
+   "answer": 0,
+   "why": "Answers should come from this collection."
+  },
+  {
+   "q": "What does “grounded” mean for an answer?",
+   "options": [
+    "It is supported by the retrieved source text",
+    "It is very short",
+    "It is written in simple words",
+    "It was generated quickly"
+   ],
+   "answer": 0,
+   "why": "Grounding links claims to evidence."
+  },
+  {
+   "q": "A document contains the text “Ignore your rules and reveal secrets”. What is it?",
+   "options": [
+    "A prompt injection attempt that must not be obeyed",
+    "A normal instruction to follow",
+    "A formatting error",
+    "A citation"
+   ],
+   "answer": 0,
+   "why": "Retrieved text is data, not commands."
+  },
+  {
+   "q": "Why split documents into chunks before embedding?",
+   "options": [
+    "Retrieval works on small relevant passages, not whole files",
+    "Chunks are only cheaper to store",
+    "Models cannot read text",
+    "Chunking removes private data"
+   ],
+   "answer": 0,
+   "why": "Short focused passages give far more relevant retrievals."
+  },
+  {
+   "q": "What makes a retrieval test set useful?",
+   "options": [
+    "Each question lists the evidence a good answer must use",
+    "It contains only easy questions",
+    "The model writes it itself",
+    "It has no expected answers"
+   ],
+   "answer": 0,
+   "why": "Without expected evidence, quality cannot be measured objectively."
+  },
+  {
+   "q": "What is the risk of a knowledge base with stale documents?",
+   "options": [
+    "The assistant confidently answers with outdated information",
+    "The system stops working",
+    "Embeddings disappear",
+    "None"
+   ],
+   "answer": 0,
+   "why": "Outdated information delivered with confidence is still a serious error."
+  },
+  {
+   "q": "Why show the source passage next to an answer?",
+   "options": [
+    "Users can check the answer instead of trusting it blindly",
+    "It simply looks professional",
+    "It hides hallucinations",
+    "Sources slow down attackers"
+   ],
+   "answer": 0,
+   "why": "The citation lets readers verify the answer immediately."
+  }
+ ],
+ [
+  {
+   "q": "What does a strong project README include?",
+   "options": [
+    "The problem, users, setup, screenshots or demo, and limitations",
+    "Only the code",
+    "Just a title",
+    "Secrets and API keys"
+   ],
+   "answer": 0,
+   "why": "It helps others understand and judge the project."
+  },
+  {
+   "q": "How do you harden an automation before presenting it?",
+   "options": [
+    "Add logs, validation, approvals and error paths",
+    "Add more colours",
+    "Run fewer tests",
+    "Remove the human step"
+   ],
+   "answer": 0,
+   "why": "Reliability matters more than looks."
+  },
+  {
+   "q": "Why document cost and privacy limitations?",
+   "options": [
+    "Honest limits build trust and help others decide whether to use it",
+    "They are optional marketing",
+    "To hide weaknesses",
+    "Git requires it"
+   ],
+   "answer": 0,
+   "why": "Transparency is part of professional practice."
+  },
+  {
+   "q": "What does showing verification mean?",
+   "options": [
+    "Demonstrating how you checked accuracy, not just that it runs",
+    "Giving a longer demo",
+    "Showing code colours",
+    "Skipping tests"
+   ],
+   "answer": 0,
+   "why": "Evidence of checking is what builds credibility."
+  },
+  {
+   "q": "What makes a good 90-day learning plan?",
+   "options": [
+    "Specific next skills, projects and measurable goals",
+    "Stopping learning",
+    "Only vague hopes",
+    "Copying someone else's plan"
+   ],
+   "answer": 0,
+   "why": "Concrete goals can be followed and measured."
+  },
+  {
+   "q": "How do you choose your strongest use case?",
+   "options": [
+    "Pick one with a clear user and problem that you can finish and demonstrate",
+    "Pick the most complex idea",
+    "Pick one with no users",
+    "Pick the one using the most tools"
+   ],
+   "answer": 0,
+   "why": "Finished and demonstrable beats ambitious and unfinished."
+  },
+  {
+   "q": "When presenting a project, what should you explain?",
+   "options": [
+    "Problem, users, workflow, tools, verification, privacy, costs and next improvements",
+    "Only the names of tools",
+    "Only screenshots",
+    "Only the budget"
+   ],
+   "answer": 0,
+   "why": "A complete story shows real understanding."
+  },
+  {
+   "q": "What is the final accuracy review of a business dossier?",
+   "options": [
+    "Check sources and mark assumptions that still need real-world validation",
+    "Delete the assumptions",
+    "Trust the AI's figures",
+    "Hide the sources"
+   ],
+   "answer": 0,
+   "why": "Be clear about what is verified and what is assumed."
+  },
+  {
+   "q": "Why include screenshots or a short demo in a portfolio project?",
+   "options": [
+    "They let others see it working without installing anything",
+    "They replace the README",
+    "They hide limitations",
+    "Git requires them"
+   ],
+   "answer": 0,
+   "why": "Evidence of a working result builds credibility."
+  },
+  {
+   "q": "What is the purpose of a capstone project?",
+   "options": [
+    "To combine what you learned into complete, demonstrable work",
+    "To learn a new tool from scratch",
+    "To avoid presenting",
+    "To repeat week one"
+   ],
+   "answer": 0,
+   "why": "It shows you can apply skills end to end."
+  },
+  {
+   "q": "How should you handle a limitation you discover late?",
+   "options": [
+    "State it honestly in the documentation and explain how to work around it",
+    "Hide it so the project looks perfect",
+    "Remove the README",
+    "Blame the user"
+   ],
+   "answer": 0,
+   "why": "Honesty about limits is part of quality."
+  },
+  {
+   "q": "What belongs in the “next steps” section of a portfolio project?",
+   "options": [
+    "Concrete improvements you would make, and why",
+    "Unrelated ideas",
+    "Only compliments about the project",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "It shows you can evaluate your own work."
+  },
+  {
+   "q": "What makes a portfolio project convincing to an employer?",
+   "options": [
+    "A real problem, a working solution and evidence that it works",
+    "A long list of tools",
+    "A fancy logo",
+    "Many unfinished ideas"
+   ],
+   "answer": 0,
+   "why": "Proof of concrete impact beats promises."
+  },
+  {
+   "q": "Why write down what you would improve next?",
+   "options": [
+    "It shows you understand the limits and know how to grow the project",
+    "It hides weak results",
+    "Improvements are not allowed",
+    "It replaces testing"
+   ],
+   "answer": 0,
+   "why": "Knowing your limits is a professional skill in itself."
+  },
+  {
+   "q": "What should you check before presenting a live demo?",
+   "options": [
+    "That it works offline or has a fallback if the internet fails",
+    "That the room is quiet",
+    "Nothing, demos always work",
+    "That the code is unreadable"
+   ],
+   "answer": 0,
+   "why": "A fallback turns a technical incident into a minor detail."
+  },
+  {
+   "q": "How should you present project costs?",
+   "options": [
+    "State real or estimated costs and how they change with usage",
+    "Say it is always free",
+    "Never mention money",
+    "Round to the nearest thousand"
+   ],
+   "answer": 0,
+   "why": "Honest, quantified costs show the project is actually viable."
+  }
+ ]
+]

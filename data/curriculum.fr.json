@@ -1,0 +1,411 @@
+[
+ {
+  "title": "Maîtrise professionnelle de l’IA",
+  "tag": "FONDATIONS",
+  "desc": "Utilisez l’IA comme assistant professionnel fiable pour la recherche, la rédaction, l’analyse et la productivité.",
+  "outcomes": [
+   "Ingénierie de prompts",
+   "Recherche et vérification des faits",
+   "Création de documents et de rapports",
+   "Analyse de tableurs"
+  ],
+  "days": [
+   "Configurez votre espace de travail IA ; découvrez les forces et les limites des modèles.",
+   "Exercez-vous aux prompts structurés : rôle, tâche, contexte, contraintes et format de sortie.",
+   "Transformez des notes brutes en e-mails, rapports et synthèses professionnels.",
+   "Utilisez l’IA pour analyser un tableur d’exemple ; vérifiez vous-même les calculs.",
+   "Comparez les réponses de deux assistants IA et vérifiez les affirmations clés.",
+   "Créez une bibliothèque réutilisable de 20 prompts de travail.",
+   "Relisez, documentez votre méthode de travail et réalisez le défi de la semaine."
+  ],
+  "tasks": [
+   "Créez un modèle de prompt réutilisable avec rôle, tâche, contexte, format et contrôles qualité.",
+   "Rédigez un rapport professionnel à partir de notes d’exemple et vérifiez chaque affirmation factuelle.",
+   "Analysez un fichier CSV ou un tableur d’exemple et vérifiez les calculs de façon indépendante.",
+   "Créez une note de recherche avec liens vers les sources et incertitudes clairement signalées.",
+   "Enregistrez 10 prompts réutilisables dans votre bibliothèque de notes."
+  ],
+  "challenge": "Créez une boîte à outils de productivité IA professionnelle : prompts réutilisables, modèle de rapport, liste de contrôle de recherche et méthode d’analyse de tableurs.",
+  "resources": [
+   "r1",
+   "r4",
+   "r2",
+   "r29",
+   "r3",
+   "r30"
+  ],
+  "taskIds": [
+   "w1t1",
+   "w1t2",
+   "w1t3",
+   "w1t4",
+   "w1t5"
+  ],
+  "hints": [
+   "Partez de l’atelier de prompts dans Pratique : il construit rôle, tâche, contexte, format et contrôles pour vous.",
+   "Donnez à l’IA vos notes et le public visé ; puis vérifiez chaque chiffre et chaque nom avant d’utiliser le texte.",
+   "Demandez aussi la méthode : « montrez les étapes ou formules utilisées » pour pouvoir revérifier les totaux.",
+   "Demandez une section par question et exigez un niveau de confiance pour chaque affirmation.",
+   "Enregistrez chaque prompt avec un titre court et son usage ; votre bibliothèque de notes suffit."
+  ]
+ },
+ {
+  "title": "L’IA pour l’entreprise et l’entrepreneuriat",
+  "tag": "ENTREPRISE",
+  "desc": "Utilisez l’IA pour étudier les marchés, construire des modèles économiques et rédiger des plans d’affaires concrets.",
+  "outcomes": [
+   "Détection d’opportunités",
+   "Étude de marché et de la concurrence",
+   "Conception du modèle économique",
+   "Hypothèses financières et marketing"
+  ],
+  "days": [
+   "Identifiez cinq problèmes que des particuliers ou des entreprises accepteraient de payer pour résoudre.",
+   "Définissez un client cible et menez une étude de marché structurée.",
+   "Cartographiez les concurrents, les alternatives, les prix et la différenciation.",
+   "Rédigez un modèle économique et une proposition de valeur.",
+   "Construisez un modèle simple de revenus, de coûts et de seuil de rentabilité ; vérifiez les hypothèses.",
+   "Élaborez un plan de mise sur le marché et de contenu.",
+   "Présentez un plan d’affaires concis et identifiez ce qui doit être validé sur le terrain."
+  ],
+  "tasks": [
+   "Générez et classez cinq opportunités d’affaires selon des critères d’évaluation explicites.",
+   "Créez un persona client et des questions d’entretien pour valider le besoin.",
+   "Construisez un tableau comparatif de la concurrence à partir de sources vérifiables.",
+   "Rédigez un business model canvas et une proposition de valeur.",
+   "Créez une projection financière sur 12 mois fondée sur des hypothèses."
+  ],
+  "challenge": "Produisez un dossier d’opportunité pour une petite entreprise ougandaise, avec preuves, hypothèses, coûts, scénarios de revenus et plan de validation.",
+  "resources": [
+   "r5",
+   "r7",
+   "r6",
+   "r31",
+   "r8",
+   "r42",
+   "r43"
+  ],
+  "taskIds": [
+   "w2t1",
+   "w2t2",
+   "w2t3",
+   "w2t4",
+   "w2t5"
+  ],
+  "hints": [
+   "Demandez à l’IA de noter chaque idée selon la taille du marché, l’effort et votre avantage — puis discutez ces notes.",
+   "Visez le concret : rôle, budget, solution actuelle. Un persona vague donne un plan vague.",
+   "Exigez une source par ligne ; ouvrez-en au moins deux avant de croire un prix ou une fonctionnalité.",
+   "Une phrase par bloc suffit. Si un bloc demande un paragraphe, c’est qu’il n’est pas encore clair.",
+   "Construisez-la dans un tableur, pas dans le chat — demandez à l’IA la liste des hypothèses à inclure."
+  ]
+ },
+ {
+  "title": "Automatisation des flux de travail",
+  "tag": "AUTOMATISATION",
+  "desc": "Connectez des applications et automatisez les tâches répétitives avec des déclencheurs, des nœuds, des API et la gestion des erreurs.",
+  "outcomes": [
+   "Les bases de n8n",
+   "Déclencheurs et nœuds",
+   "API et webhooks",
+   "Traitement des données et gestion des erreurs"
+  ],
+  "days": [
+   "Installez ou accédez à n8n ; explorez les workflows, les nœuds et les identifiants.",
+   "Créez un workflow à déclenchement manuel avec plusieurs étapes.",
+   "Utilisez un formulaire ou un webhook comme déclencheur et validez les données reçues.",
+   "Appelez une API de test publique avec un nœud HTTP Request.",
+   "Transformez des données JSON et ajoutez des branches conditionnelles.",
+   "Ajoutez la gestion des erreurs, des journaux et une notification humaine.",
+   "Testez et documentez un workflow complet de bout en bout."
+  ],
+  "tasks": [
+   "Créez un workflow n8n avec un déclencheur manuel et au moins trois nœuds.",
+   "Recevez des exemples de demandes d’achat via un formulaire ou un webhook.",
+   "Appelez une API et transformez sa réponse JSON.",
+   "Ajoutez un routage conditionnel pour les demandes incomplètes ou urgentes.",
+   "Documentez l’installation, les identifiants, la gestion des erreurs et les cas de test."
+  ],
+  "challenge": "Créez un workflow de réception des demandes d’achat qui valide les demandes, les enregistre dans un tableur et envoie les demandes incomplètes à une vérification humaine.",
+  "resources": [
+   "r9",
+   "r11",
+   "r10",
+   "r32",
+   "r12",
+   "r33",
+   "r44",
+   "r46",
+   "r45",
+   "r47"
+  ],
+  "taskIds": [
+   "w3t1",
+   "w3t2",
+   "w3t3",
+   "w3t4",
+   "w3t5"
+  ],
+  "hints": [
+   "Commencez par Déclencheur → Modifier les champs → Requête HTTP. Renommez les nœuds pour que le workflow se lise comme une phrase.",
+   "Envoyez des données de test avec curl ou le bouton de test intégré avant de brancher un vrai formulaire.",
+   "Utilisez d’abord une API publique gratuite (météo, citations). Affichez le JSON brut avant de le transformer.",
+   "Ajoutez un nœud IF sur un champ comme « urgent » — puis testez les deux branches avec des données d’exemple.",
+   "Notez l’emplacement des identifiants, les chemins d’erreur et trois cas de test ; vous vous remercierez plus tard."
+  ]
+ },
+ {
+  "title": "Agents IA",
+  "tag": "AGENTS",
+  "desc": "Comprenez les agents IA qui utilisent des outils et construisez des workflows encadrés avec approbation et traçabilité.",
+  "outcomes": [
+   "Agent ou workflow",
+   "Appel d’outils",
+   "Mémoire et contexte",
+   "Contrôle humain dans la boucle"
+  ],
+  "days": [
+   "Comprenez l’architecture d’un agent et reconnaissez quand un simple workflow suffit.",
+   "Concevez un rôle d’agent encadré, avec instructions et critères de réussite.",
+   "Connectez un agent à des outils sûrs en lecture seule.",
+   "Ajoutez des sorties structurées et validez les entrées des outils.",
+   "Explorez la mémoire et la recherche d’informations ; décidez ce qui ne doit pas être stocké.",
+   "Ajoutez une approbation humaine avant toute action aux conséquences importantes.",
+   "Testez les cas limites, l’injection de prompt et la gestion des échecs."
+  ],
+  "tasks": [
+   "Dessinez l’architecture d’un agent montrant le modèle, les outils, les entrées et les sorties.",
+   "Construisez un agent de recherche en lecture seule ou un workflow d’agent simulé.",
+   "Exigez une sortie JSON structurée et validez les champs obligatoires.",
+   "Ajoutez une validation humaine avant toute action externe.",
+   "Testez cinq cas d’échec et notez les mesures correctives."
+  ],
+  "challenge": "Créez un assistant de recherche de fournisseurs qui extrait les besoins, organise les preuves sur les fournisseurs et rédige un rapport comparatif, en laissant les décisions et les approbations à une personne.",
+  "resources": [
+   "r13",
+   "r15",
+   "r14",
+   "r34",
+   "r16",
+   "r35"
+  ],
+  "taskIds": [
+   "w4t1",
+   "w4t2",
+   "w4t3",
+   "w4t4",
+   "w4t5"
+  ],
+  "hints": [
+   "Dessinez d’abord sur papier le modèle, les outils, les entrées, les sorties et l’étape de validation — le code vient ensuite.",
+   "Ne donnez que des outils de lecture (recherche, documents) ; rien qui envoie, supprime ou paie.",
+   "Fournissez le schéma JSON exact dans le prompt et validez les champs obligatoires avant d’utiliser la réponse.",
+   "Faites passer toute action externe par une notification humaine d’abord ; automatisez seulement une fois la confiance établie.",
+   "Testez au moins : aucun résultat, JSON malformé, outil hors délai, injection de prompt et action trop zélée."
+  ]
+ },
+ {
+  "title": "Programmation pour l’IA",
+  "tag": "DÉVELOPPEMENT",
+  "desc": "Acquérez les bases du développement logiciel pour personnaliser des outils d’IA et connecter des services en toute sécurité.",
+  "outcomes": [
+   "Les bases de Python",
+   "JSON et traitement des données",
+   "HTTP et API",
+   "Git et variables d’environnement"
+  ],
+  "days": [
+   "Installez Python et VS Code ; exécutez un premier script.",
+   "Pratiquez les variables, les chaînes, les listes, les dictionnaires et les conditions.",
+   "Écrivez des fonctions et des boucles, et gérez les exceptions.",
+   "Lisez et écrivez des fichiers CSV et JSON.",
+   "Comprenez les requêtes HTTP et appelez une API publique sans risque.",
+   "Utilisez des variables d’environnement pour les secrets ; n’écrivez jamais de clés API en dur.",
+   "Créez un dépôt GitHub et rédigez un README utile."
+  ],
+  "tasks": [
+   "Écrivez un script Python qui calcule les coûts d’achat totaux et les taxes.",
+   "Lisez les données de fournisseurs depuis un fichier CSV et résumez-les.",
+   "Convertissez un dictionnaire Python en JSON, puis refaites l’opération en sens inverse.",
+   "Appelez une API de test publique et gérez une réponse en échec.",
+   "Créez un dépôt Git avec un README et un fichier .gitignore."
+  ],
+  "challenge": "Créez un analyseur de devis fournisseurs en ligne de commande qui importe des données CSV, calcule les totaux et exporte une synthèse comparative.",
+  "resources": [
+   "r17",
+   "r19",
+   "r18",
+   "r36",
+   "r20",
+   "r37"
+  ],
+  "taskIds": [
+   "w5t1",
+   "w5t2",
+   "w5t3",
+   "w5t4",
+   "w5t5"
+  ],
+  "hints": [
+   "Utilisez une liste de prix et additionnez avec une boucle ou sum() ; affichez les valeurs intermédiaires pour vérifier.",
+   "Le module csv ou pandas convient ; commencez par csv.reader et un dictionnaire de totaux.",
+   "json.dumps transforme un dict en texte ; json.loads fait l’inverse. Faites l’aller-retour pour vérifier que rien ne se perd.",
+   "Utilisez requests.get, vérifiez response.status_code et affichez response.text avant d’analyser.",
+   "git init, ajoutez d’abord un .gitignore (jamais de clés commitées), puis votre README — messages de commit au présent."
+  ]
+ },
+ {
+  "title": "Créer des applications d’IA",
+  "tag": "CRÉATION D’APPS",
+  "desc": "Créez une interface utile autour d’un modèle ou d’un service d’IA local et empaquetez-la en application.",
+  "outcomes": [
+   "Interfaces Streamlit",
+   "Intégration de modèles",
+   "Téléversement et analyse de fichiers",
+   "Bases des tests et du déploiement"
+  ],
+  "days": [
+   "Installez Streamlit et construisez une petite application à plusieurs champs de saisie.",
+   "Créez des formulaires, des tableaux, des messages d’état et un téléversement de fichiers.",
+   "Connectez un modèle via une interface gratuite ou un modèle local.",
+   "Analysez des exemples de devis et validez les champs extraits.",
+   "Générez des tableaux comparatifs et des rapports CSV téléchargeables.",
+   "Ajoutez la validation des saisies, des messages d’erreur et un avis de confidentialité.",
+   "Testez avec des cas d’exemple et rédigez les instructions d’installation."
+  ],
+  "tasks": [
+   "Construisez une application Streamlit avec un titre clair, un formulaire de saisie et une zone de résultats.",
+   "Téléversez un fichier CSV d’exemple et affichez son contenu.",
+   "Connectez un modèle ou un point d’accès Ollama local ; expliquez ses limites.",
+   "Générez un rapport comparatif de fournisseurs téléchargeable.",
+   "Rédigez un README avec les étapes d’installation, de lancement et de dépannage."
+  ],
+  "challenge": "Créez un assistant d’achats local à base d’IA qui compare des devis de fournisseurs et exporte un rapport d’évaluation. Commencez par des calculs transparents fondés sur des règles ; ajoutez l’extraction par IA en option.",
+  "resources": [
+   "r22",
+   "r24",
+   "r21",
+   "r39",
+   "r23",
+   "r38"
+  ],
+  "taskIds": [
+   "w6t1",
+   "w6t2",
+   "w6t3",
+   "w6t4",
+   "w6t5"
+  ],
+  "hints": [
+   "st.title, st.form, st.write — trois briques suffisent pour une première application. Relancez après chaque petit changement.",
+   "st.file_uploader renvoie un fichier ; lisez-le avec pandas et affichez st.dataframe(df) pour vérifier.",
+   "Commencez par une API gratuite ou un modèle local Ollama ; gardez la clé dans une variable d’environnement, jamais dans le code.",
+   "Construisez d’abord le tableau avec pandas ; rendez-le téléchargeable avec st.download_button.",
+   "Rédigez le README pendant que vous construisez, pas après : installation, exécution et deux problèmes réellement rencontrés."
+  ]
+ },
+ {
+  "title": "Systèmes d’IA avancés : RAG et évaluation",
+  "tag": "AVANCÉ",
+  "desc": "Construisez des assistants fondés sur des documents et apprenez à évaluer l’exactitude, la confidentialité et la fiabilité.",
+  "outcomes": [
+   "Embeddings et recherche",
+   "Pipeline RAG",
+   "Citations de documents",
+   "Évaluation et sécurité"
+  ],
+  "days": [
+   "Comprenez les embeddings, le découpage en segments, la recherche et le RAG.",
+   "Chargez un petit ensemble de documents d’exemple non sensibles.",
+   "Créez une base de connaissances interrogeable et retrouvez les passages pertinents.",
+   "Générez des réponses fondées sur les passages retrouvés, avec citations.",
+   "Créez un jeu de questions de test avec les preuves attendues.",
+   "Testez les hallucinations, les preuves manquantes, l’injection de prompt et les contrôles d’accès.",
+   "Documentez les limites et améliorez la qualité de la recherche."
+  ],
+  "tasks": [
+   "Préparez une petite collection de documents publics ou synthétiques.",
+   "Découpez les documents en segments et retrouvez les passages pertinents pour une requête.",
+   "Générez une réponse qui cite les noms ou les sections des documents sources.",
+   "Créez 10 questions de test et évaluez l’ancrage des réponses dans les sources.",
+   "Ajoutez un comportement clair « introuvable dans les sources »."
+  ],
+  "challenge": "Créez un assistant de politiques et de documents qui répond à partir d’une petite base de connaissances et identifie le passage source de chaque réponse de fond.",
+  "resources": [
+   "r26",
+   "r27",
+   "r25",
+   "r40",
+   "r28",
+   "r41"
+  ],
+  "taskIds": [
+   "w7t1",
+   "w7t2",
+   "w7t3",
+   "w7t4",
+   "w7t5"
+  ],
+  "hints": [
+   "Choisissez 5 à 10 documents publics courts sur un seul thème ; petit et propre vaut mieux que grand et brouillon.",
+   "Des segments de 300 à 500 caractères avec un léger chevauchement sont un bon départ ; affichez ce que la recherche renvoie avant de générer.",
+   "Demandez au modèle de répondre uniquement à partir du texte récupéré et de citer la section utilisée.",
+   "Écrivez 10 questions avec le passage qui doit y répondre ; notez les réponses par rapport à cette liste.",
+   "Demandez au modèle de répondre exactement « Introuvable dans les sources » quand il manque des preuves — puis testez."
+  ]
+ },
+ {
+  "title": "Portfolio et évaluation finale",
+  "tag": "PROJET FINAL",
+  "desc": "Peaufinez, testez et présentez quatre réalisations de portfolio qui démontrent des compétences concrètes en IA.",
+  "outcomes": [
+   "Boîte à outils de productivité professionnelle",
+   "Dossier d’opportunité d’affaires",
+   "Workflow d’IA automatisé",
+   "Application d’IA fonctionnelle"
+  ],
+  "days": [
+   "Choisissez le cas d’usage le plus solide et définissez son utilisateur et son problème.",
+   "Relisez les livrables de productivité et d’entreprise pour en vérifier l’exactitude.",
+   "Renforcez l’automatisation : journaux, validation, approbations et gestion des erreurs.",
+   "Améliorez l’interface, la fiabilité et la documentation de l’application d’IA.",
+   "Lancez les tests et réunissez des captures d’écran ou une courte démo enregistrée.",
+   "Rédigez les README des projets, les notes d’architecture et les limites de coût et de confidentialité.",
+   "Présentez vos quatre projets et rédigez votre plan d’apprentissage pour les 90 prochains jours."
+  ],
+  "tasks": [
+   "Terminez une boîte à outils de productivité IA professionnelle avec des prompts réutilisables.",
+   "Terminez un dossier d’opportunité d’affaires avec sources et hypothèses.",
+   "Démontrez un workflow d’automatisation avec approbation et gestion des erreurs.",
+   "Démontrez une application d’IA avec instructions d’installation et données d’exemple.",
+   "Publiez ou empaquetez localement un README de portfolio avec captures d’écran et limites."
+  ],
+  "challenge": "Présentez quatre projets de portfolio, petits mais complets. Expliquez le problème, les utilisateurs, le flux de travail, les outils, la vérification, la confidentialité, les coûts et ce que vous amélioreriez ensuite.",
+  "resources": [
+   "r1",
+   "r4",
+   "r5",
+   "r7",
+   "r9",
+   "r11",
+   "r21",
+   "r24",
+   "r25",
+   "r40"
+  ],
+  "taskIds": [
+   "w8t1",
+   "w8t2",
+   "w8t3",
+   "w8t4",
+   "w8t5"
+  ],
+  "hints": [
+   "Repartez des livrables de la semaine 1 ; améliorez un point faible plutôt que de tout recommencer.",
+   "Vérifiez que les sources s’ouvrent encore et que les chiffres tiennent toujours ; les preuves périmées sont la faiblesse la plus courante.",
+   "Relancez le workflow de la semaine 3 avec des données de test brouillonnes ; ajoutez le journal ou le chemin d’erreur qui en ressort.",
+   "Faites essayer l’application par quelqu’un d’autre pendant que vous observez en silence ; sa première confusion est votre liste de tâches.",
+   "Une page par projet : problème, capture d’écran de la démo, mode d’emploi, limites, prochaine étape."
+  ]
+ }
+]

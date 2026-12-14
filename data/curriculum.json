@@ -1,0 +1,411 @@
+[
+ {
+  "title": "Professional AI mastery",
+  "tag": "FOUNDATION",
+  "desc": "Use AI as a reliable professional assistant for research, writing, analysis and productivity.",
+  "outcomes": [
+   "Prompt engineering",
+   "Research and fact-checking",
+   "Document and report creation",
+   "Spreadsheet analysis"
+  ],
+  "days": [
+   "Set up your AI workspace; learn model strengths and limitations.",
+   "Practice role, task, context, constraints and output prompting.",
+   "Turn rough notes into professional emails, reports and briefs.",
+   "Use AI to analyze a sample spreadsheet; verify calculations yourself.",
+   "Compare answers from two AI assistants and fact-check key claims.",
+   "Create a reusable library of 20 work prompts.",
+   "Review, document your workflow and complete the weekly challenge."
+  ],
+  "tasks": [
+   "Create a reusable prompt template with role, task, context, format and quality checks.",
+   "Draft a professional report from sample notes and verify every factual claim.",
+   "Analyze a sample CSV or spreadsheet and independently check calculations.",
+   "Create a research brief with source links and clearly marked uncertainties.",
+   "Save 10 reusable prompts in your notes library."
+  ],
+  "challenge": "Create a professional AI productivity toolkit: reusable prompts, a report template, a research checklist and a spreadsheet-analysis workflow.",
+  "resources": [
+   "r1",
+   "r4",
+   "r2",
+   "r29",
+   "r3",
+   "r30"
+  ],
+  "taskIds": [
+   "w1t1",
+   "w1t2",
+   "w1t3",
+   "w1t4",
+   "w1t5"
+  ],
+  "hints": [
+   "Start from the prompt workshop in Practice: it builds role, task, context, format and checks for you.",
+   "Give the AI your notes and the audience; then verify every number and name before using the draft.",
+   "Ask for the method too: 'show the steps or formulas you used' so you can re-check the totals.",
+   "Ask for one section per question, and require a confidence note for every claim.",
+   "Store prompts with a short title and when to use them; your notes library is enough."
+  ]
+ },
+ {
+  "title": "AI for business & entrepreneurship",
+  "tag": "BUSINESS",
+  "desc": "Use AI to investigate markets, shape business models and create practical business plans.",
+  "outcomes": [
+   "Opportunity discovery",
+   "Market and competitor research",
+   "Business model design",
+   "Financial assumptions and marketing"
+  ],
+  "days": [
+   "Identify five problems people or businesses may pay to solve.",
+   "Define a target customer and conduct structured market research.",
+   "Map competitors, alternatives, pricing and differentiation.",
+   "Draft a business model and value proposition.",
+   "Build a simple revenue, cost and break-even model; verify assumptions.",
+   "Create a go-to-market and content plan.",
+   "Present a concise business plan and identify what needs real-world validation."
+  ],
+  "tasks": [
+   "Generate and rank five business opportunities using explicit evaluation criteria.",
+   "Create a customer persona and interview questions to validate the need.",
+   "Build a competitor comparison table using verifiable sources.",
+   "Draft a business model canvas and value proposition.",
+   "Create a 12-month assumptions-based financial projection."
+  ],
+  "challenge": "Produce a business opportunity dossier for a small Ugandan business, with evidence, assumptions, costs, revenue scenarios and a validation plan.",
+  "resources": [
+   "r5",
+   "r7",
+   "r6",
+   "r31",
+   "r8",
+   "r42",
+   "r43"
+  ],
+  "taskIds": [
+   "w2t1",
+   "w2t2",
+   "w2t3",
+   "w2t4",
+   "w2t5"
+  ],
+  "hints": [
+   "Ask the AI to score each idea on market size, effort and your advantage — then challenge the scores.",
+   "Push for specifics: role, budget, current workaround. Vague personas produce vague plans.",
+   "Ask for a source per row; open at least two before trusting a price or feature.",
+   "One sentence per block is enough. If a block needs a paragraph, it is not clear yet.",
+   "Build it in a spreadsheet, not in chat — ask the AI to list the assumptions you should include."
+  ]
+ },
+ {
+  "title": "Workflow automation",
+  "tag": "AUTOMATION",
+  "desc": "Connect apps and automate repetitive work with triggers, nodes, APIs and error handling.",
+  "outcomes": [
+   "n8n fundamentals",
+   "Triggers and nodes",
+   "APIs and webhooks",
+   "Data handling and error paths"
+  ],
+  "days": [
+   "Install or access n8n; explore workflows, nodes and credentials.",
+   "Build a manual-trigger workflow with multiple steps.",
+   "Use a form or webhook trigger and validate incoming data.",
+   "Call a public test API using an HTTP Request node.",
+   "Transform JSON data and add conditional branches.",
+   "Add error handling, logs and a human notification step.",
+   "Test and document an end-to-end workflow."
+  ],
+  "tasks": [
+   "Create an n8n workflow with a manual trigger and at least three nodes.",
+   "Receive sample purchase-request data through a form or webhook.",
+   "Call an API and transform its JSON response.",
+   "Add conditional routing for incomplete or urgent requests.",
+   "Document setup, credentials, error handling and test cases."
+  ],
+  "challenge": "Build a purchase-request intake workflow that validates requests, records them in a spreadsheet and routes incomplete requests for human review.",
+  "resources": [
+   "r9",
+   "r11",
+   "r10",
+   "r32",
+   "r12",
+   "r33",
+   "r44",
+   "r46",
+   "r45",
+   "r47"
+  ],
+  "taskIds": [
+   "w3t1",
+   "w3t2",
+   "w3t3",
+   "w3t4",
+   "w3t5"
+  ],
+  "hints": [
+   "Start with Trigger → Edit Fields → HTTP Request. Rename nodes so the workflow reads like a sentence.",
+   "Send test data with curl or the built-in test button before wiring a real form.",
+   "Use a free public API first (weather, quotes). Print the raw JSON before transforming it.",
+   "Add an IF node on a field like 'urgent' — then test both branches with sample data.",
+   "Note where credentials live, the error paths and three test cases; your future self will thank you."
+  ]
+ },
+ {
+  "title": "AI agents",
+  "tag": "AGENTS",
+  "desc": "Understand tool-using AI agents and build bounded workflows with approval and auditability.",
+  "outcomes": [
+   "Agent vs workflow",
+   "Tool calling",
+   "Memory and context",
+   "Human-in-the-loop controls"
+  ],
+  "days": [
+   "Understand agent architecture and when a normal workflow is better.",
+   "Design a bounded agent role, instructions and success criteria.",
+   "Connect an agent to safe read-only tools.",
+   "Add structured outputs and validate tool inputs.",
+   "Explore memory and retrieval; decide what should not be stored.",
+   "Add human approval before consequential actions.",
+   "Test edge cases, prompt injection and failure handling."
+  ],
+  "tasks": [
+   "Draw an agent architecture showing model, tools, inputs and outputs.",
+   "Build a read-only research agent or simulated agent workflow.",
+   "Require structured JSON output and validate required fields.",
+   "Add a human approval gate before any external action.",
+   "Test five failure cases and record mitigations."
+  ],
+  "challenge": "Create a supplier research assistant that extracts requirements, organizes supplier evidence and drafts a comparison report while leaving decisions and approvals to a person.",
+  "resources": [
+   "r13",
+   "r15",
+   "r14",
+   "r34",
+   "r16",
+   "r35"
+  ],
+  "taskIds": [
+   "w4t1",
+   "w4t2",
+   "w4t3",
+   "w4t4",
+   "w4t5"
+  ],
+  "hints": [
+   "Draw the model, tools, inputs, outputs and the approval step on paper first — code comes after.",
+   "Give it only read-only tools (search, documents); nothing that sends, deletes or pays.",
+   "Put the exact JSON schema in the prompt and validate required fields before using the output.",
+   "Route any external action through a human notification first; automate only once trust is earned.",
+   "Test at least: no results, malformed JSON, tool timeout, prompt injection and an over-eager action."
+  ]
+ },
+ {
+  "title": "Programming for AI",
+  "tag": "DEVELOPMENT",
+  "desc": "Build enough software foundations to customize AI tools and connect services safely.",
+  "outcomes": [
+   "Python fundamentals",
+   "JSON and data handling",
+   "HTTP and APIs",
+   "Git and environment variables"
+  ],
+  "days": [
+   "Install Python and VS Code; run a first script.",
+   "Practice variables, strings, lists, dictionaries and conditions.",
+   "Write functions, loops and handle exceptions.",
+   "Read and write CSV and JSON files.",
+   "Understand HTTP requests and call a safe public API.",
+   "Use environment variables for secrets; never hardcode API keys.",
+   "Create a GitHub repository and write a useful README."
+  ],
+  "tasks": [
+   "Write a Python script to calculate total procurement costs and taxes.",
+   "Read supplier data from a CSV file and summarize it.",
+   "Convert a Python dictionary to JSON and back.",
+   "Call a public test API and handle an unsuccessful response.",
+   "Create a Git repository with a README and .gitignore."
+  ],
+  "challenge": "Build a command-line supplier quotation analyzer that imports CSV data, calculates totals and exports a comparison summary.",
+  "resources": [
+   "r17",
+   "r19",
+   "r18",
+   "r36",
+   "r20",
+   "r37"
+  ],
+  "taskIds": [
+   "w5t1",
+   "w5t2",
+   "w5t3",
+   "w5t4",
+   "w5t5"
+  ],
+  "hints": [
+   "Use a list of prices and sum it with a loop or sum(); print intermediate values to check yourself.",
+   "The csv module or pandas both work; start with csv.reader and a dictionary of totals.",
+   "json.dumps turns a dict into text; json.loads turns it back. Round-trip it to check nothing is lost.",
+   "Use requests.get, check response.status_code, and print response.text before parsing.",
+   "git init, add a .gitignore first (never commit keys), then your README — commit messages in the present tense."
+  ]
+ },
+ {
+  "title": "Build AI applications",
+  "tag": "APP BUILDING",
+  "desc": "Create a useful interface around a model or local AI service and package it as an application.",
+  "outcomes": [
+   "Streamlit interfaces",
+   "Model integration",
+   "File upload and parsing",
+   "Testing and deployment basics"
+  ],
+  "days": [
+   "Install Streamlit and build a small multi-input app.",
+   "Create forms, tables, status messages and file upload.",
+   "Connect to a model through a free-tier interface or local model.",
+   "Parse sample quotation data and validate extracted fields.",
+   "Generate comparison tables and downloadable CSV reports.",
+   "Add input validation, error messages and a privacy notice.",
+   "Test with sample cases and write setup instructions."
+  ],
+  "tasks": [
+   "Build a Streamlit app with a clear title, input form and results section.",
+   "Upload a sample CSV and display its contents.",
+   "Connect a model or local Ollama endpoint; explain any limits.",
+   "Generate a downloadable supplier comparison report.",
+   "Write a README with installation, run and troubleshooting steps."
+  ],
+  "challenge": "Build a local AI procurement assistant that compares supplier quotations and exports an evaluation report. Start with transparent rule-based calculations; add AI extraction as an optional feature.",
+  "resources": [
+   "r22",
+   "r24",
+   "r21",
+   "r39",
+   "r23",
+   "r38"
+  ],
+  "taskIds": [
+   "w6t1",
+   "w6t2",
+   "w6t3",
+   "w6t4",
+   "w6t5"
+  ],
+  "hints": [
+   "st.title, st.form, st.write — three building blocks cover a first app. Rerun after every small change.",
+   "st.file_uploader gives a file object; read it with pandas and show st.dataframe(df) to check.",
+   "Start with a free-tier API or local Ollama; keep the key in an environment variable, never in the code.",
+   "Build the table with plain pandas first; make it downloadable with st.download_button.",
+   "Write the README while you build, not after: install steps, how to run, and two issues you actually hit."
+  ]
+ },
+ {
+  "title": "Advanced AI systems: RAG and evaluation",
+  "tag": "ADVANCED",
+  "desc": "Build document-grounded assistants and learn how to evaluate accuracy, privacy and reliability.",
+  "outcomes": [
+   "Embeddings and retrieval",
+   "RAG pipeline",
+   "Document citations",
+   "Evaluation and security"
+  ],
+  "days": [
+   "Understand embeddings, chunking, retrieval and RAG.",
+   "Load a small set of non-sensitive sample documents.",
+   "Create a searchable knowledge base and retrieve relevant passages.",
+   "Generate answers grounded in retrieved text with citations.",
+   "Create a test set of questions and expected evidence.",
+   "Test hallucinations, missing evidence, prompt injection and access controls.",
+   "Document limitations and improve retrieval quality."
+  ],
+  "tasks": [
+   "Prepare a small public or synthetic document collection.",
+   "Chunk documents and retrieve relevant passages for a query.",
+   "Generate an answer that cites source document names or sections.",
+   "Create 10 test questions and score answer grounding.",
+   "Add a clear 'not found in sources' behavior."
+  ],
+  "challenge": "Build a policy/document assistant that answers from a small knowledge base and identifies the source passage for every substantive answer.",
+  "resources": [
+   "r26",
+   "r27",
+   "r25",
+   "r40",
+   "r28",
+   "r41"
+  ],
+  "taskIds": [
+   "w7t1",
+   "w7t2",
+   "w7t3",
+   "w7t4",
+   "w7t5"
+  ],
+  "hints": [
+   "Pick 5–10 short public documents on one topic; small and clean beats big and messy.",
+   "Chunks of 300–500 characters with a small overlap are a good start; print what retrieval returns before generating.",
+   "Instruct the model to answer only from the retrieved text and to name the section it used.",
+   "Write 10 questions with the passage that should answer each; score answers against that list.",
+   "Instruct the model to say exactly 'Not found in sources' when evidence is missing — then test it."
+  ]
+ },
+ {
+  "title": "Portfolio and final assessment",
+  "tag": "CAPSTONE",
+  "desc": "Polish, test and present four portfolio outcomes that demonstrate practical AI capability.",
+  "outcomes": [
+   "Professional productivity toolkit",
+   "Business opportunity dossier",
+   "Automated AI workflow",
+   "Working AI application"
+  ],
+  "days": [
+   "Choose the strongest use case and define its user and problem.",
+   "Review the productivity and business deliverables for accuracy.",
+   "Harden the automation: logs, validation, approvals and error paths.",
+   "Improve the AI application UI, reliability and documentation.",
+   "Run tests and collect screenshots or a short demo recording.",
+   "Write project READMEs, architecture notes and cost/privacy limitations.",
+   "Present your four projects and write a next-90-days learning plan."
+  ],
+  "tasks": [
+   "Complete a professional AI productivity toolkit with reusable prompts.",
+   "Complete a business opportunity dossier with sources and assumptions.",
+   "Demonstrate an automation workflow with approval and error handling.",
+   "Demonstrate an AI application with setup instructions and sample data.",
+   "Publish or locally package a portfolio README with screenshots and limitations."
+  ],
+  "challenge": "Present four small but complete portfolio projects. Explain the problem, users, workflow, tools, verification, privacy, costs and what you would improve next.",
+  "resources": [
+   "r1",
+   "r4",
+   "r5",
+   "r7",
+   "r9",
+   "r11",
+   "r21",
+   "r24",
+   "r25",
+   "r40"
+  ],
+  "taskIds": [
+   "w8t1",
+   "w8t2",
+   "w8t3",
+   "w8t4",
+   "w8t5"
+  ],
+  "hints": [
+   "Reuse your week 1 deliverables; improve one weak spot rather than starting over.",
+   "Check that sources still open and numbers still hold; stale evidence is the most common weakness.",
+   "Re-run your week 3 workflow with messy test data; add the log or error path it reveals.",
+   "Watch someone else try the app in silence; their first confusion is your task list.",
+   "One page per project: problem, demo screenshot, how to run, limits, next step."
+  ]
+ }
+]

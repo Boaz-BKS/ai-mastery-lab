@@ -1,0 +1,50 @@
+[
+ {
+  "title": "Assistant de productivité professionnelle par IA",
+  "goal": "Une boîte à outils reproductible pour la recherche, la rédaction de documents, les rapports et l’analyse de tableurs.",
+  "skills": "Ingénierie de prompts · Recherche · Vérification · Productivité",
+  "items": [
+   "Bibliothèque de prompts réutilisables",
+   "Modèles de rapports et de synthèses",
+   "Méthode d’analyse de tableurs",
+   "Liste de contrôle de vérification des faits"
+  ],
+  "week": 0
+ },
+ {
+  "title": "Assistant d’intelligence économique par IA",
+  "goal": "Un dossier d’opportunité d’affaires fondé sur l’étude des clients, les preuves sur la concurrence et des hypothèses financières transparentes.",
+  "skills": "Étude de marché · Modélisation économique · Raisonnement financier",
+  "items": [
+   "Profil client et guide d’entretien",
+   "Comparaison de la concurrence",
+   "Business model canvas",
+   "Projection sur 12 mois fondée sur des hypothèses"
+  ],
+  "week": 1
+ },
+ {
+  "title": "Agent achats et fournisseurs par IA",
+  "goal": "Un assistant encadré qui organise les preuves sur les fournisseurs et rédige des rapports comparatifs sans prendre de décision finale.",
+  "skills": "n8n · Agents · API · Validation humaine",
+  "items": [
+   "Réception et validation des demandes",
+   "Extraction des preuves sur les fournisseurs",
+   "Comparaison des devis",
+   "Validation humaine et piste d’audit"
+  ],
+  "week": 3
+ },
+ {
+  "title": "Application d’achats par IA",
+  "goal": "Une application web locale pour comparer les devis de fournisseurs et exporter un rapport d’évaluation.",
+  "skills": "Python · Streamlit · Traitement des données · Intégration d’IA",
+  "items": [
+   "Import de fichier CSV / devis",
+   "Calculs de coûts transparents",
+   "Tableau comparatif des fournisseurs",
+   "Rapport téléchargeable et README"
+  ],
+  "week": 5
+ }
+]

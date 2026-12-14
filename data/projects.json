@@ -1,0 +1,50 @@
+[
+ {
+  "title": "AI Professional Productivity Assistant",
+  "goal": "A repeatable toolkit for research, document drafting, reporting and spreadsheet analysis.",
+  "skills": "Prompt engineering · Research · Verification · Productivity",
+  "items": [
+   "Reusable prompt library",
+   "Report and briefing templates",
+   "Spreadsheet analysis workflow",
+   "Fact-checking checklist"
+  ],
+  "week": 0
+ },
+ {
+  "title": "AI Business Intelligence Assistant",
+  "goal": "A business opportunity dossier grounded in customer research, competitor evidence and transparent financial assumptions.",
+  "skills": "Market research · Business modelling · Financial reasoning",
+  "items": [
+   "Customer profile and interview guide",
+   "Competitor comparison",
+   "Business model canvas",
+   "12-month assumptions-based projection"
+  ],
+  "week": 1
+ },
+ {
+  "title": "AI Procurement & Supplier Agent",
+  "goal": "A controlled assistant that organises supplier evidence and drafts comparison reports without making final decisions.",
+  "skills": "n8n · Agents · APIs · Human approval",
+  "items": [
+   "Request intake and validation",
+   "Supplier evidence extraction",
+   "Quotation comparison",
+   "Human approval and audit trail"
+  ],
+  "week": 3
+ },
+ {
+  "title": "AI Procurement Application",
+  "goal": "A local web app for comparing supplier quotations and exporting an evaluation report.",
+  "skills": "Python · Streamlit · Data handling · AI integration",
+  "items": [
+   "CSV / quotation upload",
+   "Transparent cost calculations",
+   "Supplier comparison table",
+   "Downloadable report and README"
+  ],
+  "week": 5
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "ai-mastery-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An 8-week, hands-on path from AI user to AI builder. Static web app, no build step.",
+  "license": "MIT",
+  "scripts": { "test": "node tests/smoke.mjs", "start": "python3 -m http.server 8000" },
+  "devDependencies": { "jsdom": "^31.0.1" }
+}
